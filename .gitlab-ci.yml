@@ -116,7 +116,9 @@ pages:
   when: manual
   publish: site
   only :
-    - main
+    - develop
+    - master
+    - release
   script:
     - mkdocs build
   artifacts:
