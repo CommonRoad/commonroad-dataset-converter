@@ -179,3 +179,16 @@ Example: Convert the highD dataset
 docker run -v `pwd`/highd_dataset:/data:ro -v `pwd`/highd_scenarios:/output commonroad-dataset-converter \
     --max-scenarios 20 --samples-per-recording 20 /data /output highd
 ```
+
+
+## Citation
+
+If you use our converter, please cite:
+
+```bibtex
+@misc{cps2026crconverter,
+  author       = {{TUM Professorship of Cyber-Physical Systems (CPS)} and Maierhofer, Sebastian and Gressenbuch, Luis and Lin, Yuanfei and Wang, Xiao and Mascetta, Tobias and Wang, Youran and Kasselmann, Ansgar},
+  title        = {{CommonRoad} Dataset Converter},
+  year         = {2026}
+}
+```
