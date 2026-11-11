@@ -54,7 +54,7 @@ dataset_test:
     matrix :
       - PYTHON_VERSIONS : ["3.10", "3.11"]
   script:
-    - coverage run --source=./crdata -m unittest discover tests/dataset
+    - coverage run --source=./crdata -m unittest discover tests/datasets
     - coverage report -m || true
     - coverage xml
   coverage: '/(?i)total.*? (100(?:\.0+)?\%|[1-9]?\d(?:\.\d+)?\%)$/'
