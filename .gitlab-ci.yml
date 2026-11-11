@@ -10,13 +10,16 @@ default:
     - apt-get update && apt-get install -y cmake build-essential git pkg-config ca-certificates wget libomp-dev libeigen3-dev libboost-all-dev uuid-dev libcgal-dev ffmpeg libegl1
     - pip install poetry
     - poetry config virtualenvs.in-project true
-    - poetry install --with docs,dev
+    - poetry install --with docs,dev,test
     - source .venv/bin/activate
 
 variables:
   GIT_SUBMODULE_FORCE_HTTPS: "true"
   GIT_SUBMODULE_STRATEGY : recursive
 
+
+
+##### style #####
 pre_commit:
   stage: style
   before_script:
@@ -24,34 +27,77 @@ pre_commit:
   script:
     - pre-commit run --all-files --show-diff-on-failure
 
+
+##### test #####
 unittest:
   image : python:$PYTHON_VERSIONS
   stage: test
   parallel :
     matrix :
-      - PYTHON_VERSIONS : [ "3.9", "3.10", "3.11"]
+      - PYTHON_VERSIONS : ["3.10", "3.11"]
   script:
-    - poetry run python -m unittest discover tests/unittests
+    - coverage run --source=./crdata -m unittest discover tests/unittests
+    - coverage report -m || true
+    - coverage xml
+  coverage: '/(?i)total.*? (100(?:\.0+)?\%|[1-9]?\d(?:\.\d+)?\%)$/'
+  artifacts:
+    reports:
+      coverage_report:
+        coverage_format: cobertura
+        path: coverage.xml
+    expire_in: 2 days
 
 dataset_test:
   image : python:$PYTHON_VERSIONS
   stage: test
   parallel :
     matrix :
-      - PYTHON_VERSIONS : [ "3.9", "3.10", "3.11"]
+      - PYTHON_VERSIONS : ["3.10", "3.11"]
   script:
-    - python -m unittest discover tests/datasets
+    - coverage run --source=./crdata -m unittest discover tests/datasets
+    - coverage report -m || true
+    - coverage xml
+  coverage: '/(?i)total.*? (100(?:\.0+)?\%|[1-9]?\d(?:\.\d+)?\%)$/'
+  artifacts:
+    reports:
+      coverage_report:
+        coverage_format: cobertura
+        path: coverage.xml
+    expire_in: 2 days
 
-#test_nuplan :
-#  stage : test
-#  image : python:3.9
-#  allow_failure : true
-#  script :
-#    - poetry install -E nuplan
-#    - poetry run python -m unittest tests/test_nuplan.py
 
-publish_internal:
+test_build_pages:
+  stage: test
+  allow_failure: true
+  script:
+    - mkdocs build
+  artifacts:
+    paths:
+      - site
+    expire_in: 2 days
+  needs: [ ]
+
+
+##### build #####
+build_pages:
   stage: build
+  before_script:
+  when: manual
+  only:
+    - develop
+    - master
+    - release
+  script:
+    - mkdocs build
+  artifacts:
+    paths:
+      - site
+  needs: []
+
+
+##### Deploy internal #####
+publish_internal:
+  stage: deploy
   when: manual
   only:
     - master
@@ -63,22 +109,16 @@ publish_internal:
     name: staging
     url: ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/pypi
 
-build_pages:
-  stage: deploy
-  before_script:
-  script:
-    - mkdocs build
-  artifacts:
-    paths:
-      - site
-  needs: []
 
+##### Deploy external #####
 pages:
   stage: deploy
   when: manual
   publish: site
   only :
-    - main
+    - develop
+    - master
+    - release
   script:
     - mkdocs build
   artifacts:
@@ -102,7 +142,7 @@ push_to_external_pipy_release_registry:
   stage: deploy
   when: manual
   only:
-    - master
+    - release
   script:
     - poetry build
     - poetry publish -u __token__ -p ${CR_PYPI_RELEASE_API_TOKEN}

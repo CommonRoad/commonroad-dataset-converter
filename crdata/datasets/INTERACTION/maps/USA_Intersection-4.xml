@@ -1,3627 +1,3385 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<commonRoad timeStepSize="0.1" commonRoadVersion="2020a" author="Sebastian Maierhofer" affiliation="Technical University of Munich" source="CommonRoad Scenario Designer" benchmarkID="USA_Intersection-4" date="2023-11-03">
+<commonRoad timeStepSize="0.1" commonRoadVersion="2020a" author="Matthias Hamacher, Xiao Wang" affiliation="Technical University of Munich, Germany" source="The INTERACTION dataset" benchmarkID="ZAM_OpenDrive-123" date="2026-06-12">
   <location>
     <geoNameId>-999</geoNameId>
-    <gpsLatitude>0.00863031888</gpsLatitude>
-    <gpsLongitude>0.00848612585</gpsLongitude>
-    <geoTransformation>
-      <geoReference>+proj=utm +zone=32 +ellps=WGS84</geoReference>
-      <additionalTransformation>
-        <xTranslation>0.0</xTranslation>
-        <yTranslation>0.0</yTranslation>
-        <zRotation>0.0</zRotation>
-        <scaling>1.0</scaling>
-      </additionalTransformation>
-    </geoTransformation>
+    <gpsLatitude>999.0</gpsLatitude>
+    <gpsLongitude>999.0</gpsLongitude>
   </location>
   <scenarioTags>
-    <comfort/>
     <multi_lane/>
-    <urban/>
+    <comfort/>
     <intersection/>
+    <urban/>
   </scenarioTags>
-  <lanelet id="1363">
+  <lanelet id="100">
     <leftBound>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
       <point>
-        <x>78.225</x>
-        <y>10.0487</y>
+        <x>78.23</x>
+        <y>10.0488</y>
       </point>
       <point>
-        <x>70.6396</x>
-        <y>8.0559</y>
+        <x>70.64</x>
+        <y>8.056</y>
       </point>
       <point>
-        <x>69.6932</x>
-        <y>7.1975</y>
+        <x>69.69</x>
+        <y>7.1976</y>
       </point>
       <point>
-        <x>68.7467</x>
+        <x>68.75</x>
         <y>6.3391</y>
       </point>
       <point>
-        <x>66.7224</x>
-        <y>0.5457</y>
+        <x>66.72</x>
+        <y>0.5458</y>
       </point>
       <point>
-        <x>66.6511</x>
-        <y>-3.5037</y>
+        <x>66.65</x>
+        <y>-3.5038</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.3296</x>
-        <y>18.9999</y>
+        <x>91.33</x>
+        <y>19.0</y>
       </point>
       <point>
-        <x>78.059</x>
+        <x>78.06</x>
         <y>16.1029</y>
       </point>
       <point>
-        <x>72.1308</x>
+        <x>72.13</x>
         <y>14.8087</y>
       </point>
       <point>
-        <x>64.4635</x>
+        <x>64.46</x>
         <y>10.5088</y>
       </point>
       <point>
-        <x>61.8374</x>
+        <x>61.84</x>
         <y>7.6334</y>
       </point>
       <point>
-        <x>57.9597</x>
-        <y>0.6836</y>
+        <x>57.96</x>
+        <y>0.6837</y>
       </point>
       <point>
-        <x>57.8681</x>
+        <x>57.87</x>
         <y>-3.8637</y>
       </point>
     </rightBound>
-    <predecessor ref="1365"/>
-    <successor ref="1366"/>
-    <adjacentLeft ref="1368" drivingDir="same"/>
+    <predecessor ref="101"/>
+    <successor ref="102"/>
+    <adjacentLeft ref="103" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1369">
+  <lanelet id="104">
     <leftBound>
       <point>
-        <x>54.2738</x>
+        <x>54.27</x>
         <y>11.8005</y>
       </point>
       <point>
-        <x>55.5717</x>
+        <x>55.57</x>
         <y>11.7684</y>
       </point>
       <point>
-        <x>72.5433</x>
+        <x>72.54</x>
         <y>13.5687</y>
       </point>
       <point>
-        <x>76.2877</x>
+        <x>76.29</x>
         <y>14.0874</y>
       </point>
       <point>
-        <x>77.8945</x>
-        <y>14.3004</y>
+        <x>77.89</x>
+        <y>14.3005</y>
       </point>
       <point>
-        <x>78.9847</x>
-        <y>14.7694</y>
+        <x>78.98</x>
+        <y>14.7695</y>
       </point>
       <point>
-        <x>79.5253</x>
+        <x>79.53</x>
         <y>16.1309</y>
       </point>
       <point>
-        <x>79.957</x>
-        <y>17.5909</y>
+        <x>79.96</x>
+        <y>17.591</y>
       </point>
       <point>
-        <x>79.8911</x>
-        <y>18.953</y>
+        <x>79.89</x>
+        <y>18.9531</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>54.2514</x>
+        <x>54.25</x>
         <y>8.5101</y>
       </point>
       <point>
-        <x>55.4088</x>
-        <y>8.5335</y>
+        <x>55.41</x>
+        <y>8.5336</y>
       </point>
       <point>
-        <x>81.6467</x>
+        <x>81.65</x>
         <y>11.0356</y>
       </point>
       <point>
-        <x>85.294</x>
-        <y>11.7555</y>
+        <x>85.29</x>
+        <y>11.7556</y>
       </point>
       <point>
-        <x>86.6287</x>
+        <x>86.63</x>
         <y>13.0165</y>
       </point>
       <point>
-        <x>87.4068</x>
+        <x>87.41</x>
         <y>14.7532</y>
       </point>
       <point>
-        <x>87.9317</x>
-        <y>16.508</y>
+        <x>87.93</x>
+        <y>16.5081</y>
       </point>
       <point>
-        <x>88.2251</x>
-        <y>18.0919</y>
+        <x>88.23</x>
+        <y>18.092</y>
       </point>
       <point>
-        <x>87.924</x>
-        <y>19.8083</y>
+        <x>87.92</x>
+        <y>19.8084</y>
       </point>
     </rightBound>
-    <predecessor ref="1370"/>
-    <successor ref="1371"/>
-    <adjacentLeft ref="1372" drivingDir="same"/>
+    <predecessor ref="105"/>
+    <successor ref="106"/>
+    <adjacentLeft ref="107" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1373">
+  <lanelet id="108">
     <leftBound>
       <point>
-        <x>79.0691</x>
-        <y>-2.7496</y>
+        <x>79.07</x>
+        <y>-2.7497</y>
       </point>
       <point>
-        <x>78.985</x>
+        <x>78.99</x>
         <y>-2.0657</y>
       </point>
       <point>
-        <x>76.0374</x>
+        <x>76.04</x>
         <y>4.9769</y>
       </point>
       <point>
-        <x>74.2737</x>
+        <x>74.27</x>
         <y>7.3318</y>
       </point>
       <point>
-        <x>72.5099</x>
+        <x>72.51</x>
         <y>9.6867</y>
       </point>
       <point>
-        <x>67.3981</x>
+        <x>67.4</x>
         <y>11.1601</y>
       </point>
       <point>
-        <x>55.1107</x>
-        <y>11.9519</y>
+        <x>55.11</x>
+        <y>11.952</y>
       </point>
       <point>
-        <x>54.2738</x>
+        <x>54.27</x>
         <y>11.8005</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>83.1004</x>
+        <x>83.1</x>
         <y>-2.5061</y>
       </point>
       <point>
-        <x>83.0457</x>
+        <x>83.05</x>
         <y>-1.8856</y>
       </point>
       <point>
-        <x>81.1098</x>
+        <x>81.11</x>
         <y>5.9339</y>
       </point>
       <point>
-        <x>79.4321</x>
-        <y>10.319</y>
+        <x>79.43</x>
+        <y>10.3191</y>
       </point>
       <point>
-        <x>75.6919</x>
+        <x>75.69</x>
         <y>14.6855</y>
       </point>
       <point>
-        <x>72.1461</x>
+        <x>72.15</x>
         <y>16.2752</y>
       </point>
       <point>
-        <x>61.6281</x>
+        <x>61.63</x>
         <y>17.2761</y>
       </point>
       <point>
-        <x>53.9893</x>
-        <y>18.0708</y>
+        <x>53.99</x>
+        <y>18.0709</y>
       </point>
     </rightBound>
-    <predecessor ref="1374"/>
-    <successor ref="1375"/>
+    <predecessor ref="109"/>
+    <successor ref="110"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1376">
+  <lanelet id="111">
     <leftBound>
       <point>
-        <x>54.2514</x>
+        <x>54.25</x>
         <y>8.5101</y>
       </point>
       <point>
-        <x>54.9118</x>
+        <x>54.91</x>
         <y>8.4963</y>
       </point>
       <point>
-        <x>58.5076</x>
-        <y>7.1148</y>
+        <x>58.51</x>
+        <y>7.1149</y>
       </point>
       <point>
-        <x>62.5015</x>
+        <x>62.5</x>
         <y>3.4608</y>
       </point>
       <point>
-        <x>64.1333</x>
-        <y>1.4434</y>
+        <x>64.13</x>
+        <y>1.4435</y>
       </point>
       <point>
-        <x>66.5604</x>
+        <x>66.56</x>
         <y>-1.42</y>
       </point>
       <point>
-        <x>66.6511</x>
-        <y>-3.5037</y>
+        <x>66.65</x>
+        <y>-3.5038</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>54.7412</x>
-        <y>-0.1868</y>
+        <x>54.74</x>
+        <y>-0.1869</y>
       </point>
       <point>
         <x>54.86</x>
-        <y>-0.2603</y>
+        <y>-0.2604</y>
       </point>
       <point>
-        <x>56.6249</x>
+        <x>56.62</x>
         <y>-2.1004</y>
       </point>
       <point>
-        <x>57.2015</x>
-        <y>-2.9047</y>
+        <x>57.2</x>
+        <y>-2.9048</y>
       </point>
       <point>
-        <x>57.7781</x>
+        <x>57.78</x>
         <y>-3.7091</y>
       </point>
       <point>
-        <x>57.8263</x>
+        <x>57.83</x>
         <y>-3.7817</y>
       </point>
       <point>
-        <x>57.8681</x>
+        <x>57.87</x>
         <y>-3.8637</y>
       </point>
     </rightBound>
-    <predecessor ref="1377"/>
-    <successor ref="1366"/>
+    <predecessor ref="112"/>
+    <successor ref="102"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1378">
+  <lanelet id="113">
     <leftBound>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
       <point>
-        <x>91.3596</x>
-        <y>11.7245</y>
+        <x>91.36</x>
+        <y>11.7246</y>
       </point>
       <point>
-        <x>87.8019</x>
+        <x>87.8</x>
         <y>12.7708</y>
       </point>
       <point>
-        <x>85.0683</x>
-        <y>14.1971</y>
+        <x>85.07</x>
+        <y>14.1972</y>
       </point>
       <point>
-        <x>82.7354</x>
-        <y>15.9289</y>
+        <x>82.74</x>
+        <y>15.929</y>
       </point>
       <point>
-        <x>81.4889</x>
+        <x>81.49</x>
         <y>17.5977</y>
       </point>
       <point>
-        <x>80.9338</x>
+        <x>80.93</x>
         <y>19.4586</y>
       </point>
       <point>
-        <x>80.4211</x>
+        <x>80.42</x>
         <y>21.924</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.3296</x>
-        <y>18.9999</y>
+        <x>91.33</x>
+        <y>19.0</y>
       </point>
       <point>
-        <x>90.7418</x>
-        <y>19.4712</y>
+        <x>91.26</x>
+        <y>18.9906</y>
       </point>
       <point>
-        <x>90.1719</x>
-        <y>19.9989</y>
+        <x>90.1</x>
+        <y>20.0669</y>
       </point>
       <point>
-        <x>89.6019</x>
-        <y>20.5266</y>
+        <x>89.55</x>
+        <y>20.5865</y>
       </point>
       <point>
-        <x>89.0320</x>
-        <y>21.0543</y>
+        <x>88.93</x>
+        <y>21.1467</y>
       </point>
       <point>
-        <x>88.4362</x>
-        <y>21.5525</y>
+        <x>88.26</x>
+        <y>21.6834</y>
       </point>
       <point>
-        <x>87.8351</x>
-        <y>22.0443</y>
+        <x>87.56</x>
+        <y>22.2674</y>
       </point>
       <point>
-        <x>87.451</x>
-        <y>22.677</y>
+        <x>87.45</x>
+        <y>22.6771</y>
       </point>
     </rightBound>
-    <predecessor ref="1365"/>
-    <successor ref="1379"/>
+    <predecessor ref="101"/>
+    <successor ref="114"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1380">
+  <lanelet id="115">
     <leftBound>
       <point>
-        <x>82.5828</x>
+        <x>82.58</x>
         <y>48.0245</y>
       </point>
       <point>
-        <x>81.4017</x>
-        <y>47.9876</y>
+        <x>81.4</x>
+        <y>47.9877</y>
       </point>
       <point>
-        <x>77.2605</x>
+        <x>77.26</x>
         <y>47.848</y>
       </point>
       <point>
-        <x>74.2005</x>
-        <y>48.5565</y>
+        <x>74.2</x>
+        <y>48.5566</y>
       </point>
       <point>
-        <x>72.5944</x>
-        <y>49.7996</y>
+        <x>72.59</x>
+        <y>49.7997</y>
       </point>
       <point>
-        <x>71.339</x>
-        <y>51.7737</y>
+        <x>71.34</x>
+        <y>51.7738</y>
       </point>
       <point>
-        <x>70.6378</x>
+        <x>70.64</x>
         <y>54.4233</y>
       </point>
       <point>
-        <x>70.6236</x>
-        <y>55.3543</y>
+        <x>70.62</x>
+        <y>55.3544</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>82.2861</x>
+        <x>82.29</x>
         <y>52.5176</y>
       </point>
       <point>
-        <x>81.0565</x>
-        <y>52.4868</y>
+        <x>81.06</x>
+        <y>52.4869</y>
       </point>
       <point>
-        <x>78.4645</x>
+        <x>78.46</x>
         <y>52.3027</y>
       </point>
       <point>
-        <x>77.9853</x>
+        <x>77.99</x>
         <y>52.3299</y>
       </point>
       <point>
-        <x>77.5062</x>
+        <x>77.51</x>
         <y>52.3571</y>
       </point>
       <point>
-        <x>76.3465</x>
-        <y>53.152</y>
+        <x>76.35</x>
+        <y>53.1521</y>
       </point>
       <point>
-        <x>75.5982</x>
-        <y>54.4054</y>
+        <x>75.6</x>
+        <y>54.4055</y>
       </point>
       <point>
-        <x>75.5893</x>
+        <x>75.59</x>
         <y>55.0054</y>
       </point>
     </rightBound>
-    <predecessor ref="1381"/>
-    <successor ref="1382"/>
-    <adjacentRight ref="1383" drivingDir="same"/>
+    <predecessor ref="116"/>
+    <successor ref="117"/>
+    <adjacentRight ref="118" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1383">
+  <lanelet id="118">
     <leftBound>
       <point>
-        <x>82.5828</x>
+        <x>82.58</x>
         <y>48.0245</y>
       </point>
       <point>
-        <x>81.4077</x>
-        <y>47.9945</y>
+        <x>81.41</x>
+        <y>47.9946</y>
       </point>
       <point>
-        <x>78.9791</x>
-        <y>48.1694</y>
+        <x>78.98</x>
+        <y>48.1695</y>
       </point>
       <point>
-        <x>77.1906</x>
+        <x>77.19</x>
         <y>49.2079</y>
       </point>
       <point>
-        <x>76.4659</x>
-        <y>50.7942</y>
+        <x>76.47</x>
+        <y>50.7943</y>
       </point>
       <point>
-        <x>76.1392</x>
-        <y>52.0866</y>
+        <x>76.14</x>
+        <y>52.0867</y>
       </point>
       <point>
-        <x>75.5936</x>
-        <y>54.4202</y>
+        <x>75.59</x>
+        <y>54.4203</y>
       </point>
       <point>
-        <x>75.5893</x>
+        <x>75.59</x>
         <y>55.0054</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>82.2861</x>
+        <x>82.29</x>
         <y>52.5176</y>
       </point>
       <point>
-        <x>81.3984</x>
+        <x>81.4</x>
         <y>52.5171</y>
       </point>
       <point>
-        <x>80.8692</x>
-        <y>52.5848</y>
+        <x>80.87</x>
+        <y>52.5849</y>
       </point>
       <point>
-        <x>80.4489</x>
+        <x>80.45</x>
         <y>52.7603</y>
       </point>
       <point>
-        <x>80.659</x>
-        <y>52.6725</y>
+        <x>80.66</x>
+        <y>52.6726</y>
       </point>
       <point>
-        <x>80.2388</x>
+        <x>80.24</x>
         <y>52.848</y>
       </point>
       <point>
-        <x>79.7119</x>
-        <y>53.7193</y>
+        <x>79.71</x>
+        <y>53.7194</y>
       </point>
       <point>
-        <x>79.6591</x>
+        <x>79.66</x>
         <y>54.8258</y>
       </point>
     </rightBound>
-    <predecessor ref="1381"/>
-    <successor ref="1384"/>
-    <adjacentLeft ref="1380" drivingDir="same"/>
+    <predecessor ref="116"/>
+    <successor ref="119"/>
+    <adjacentLeft ref="115" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1385">
+  <lanelet id="120">
     <leftBound>
       <point>
-        <x>65.1824</x>
-        <y>53.9093</y>
+        <x>65.18</x>
+        <y>53.9094</y>
       </point>
       <point>
-        <x>65.1524</x>
-        <y>53.2739</y>
-      </point>
-      <point>
-        <x>64.995</x>
-        <y>52.1906</y>
-      </point>
-      <point>
-        <x>64.8386</x>
-        <y>50.5693</y>
-      </point>
-      <point>
-        <x>64.6836</x>
+        <x>64.68</x>
         <y>49.1945</y>
       </point>
       <point>
-        <x>64.4412</x>
-        <y>48.1599</y>
+        <x>64.44</x>
+        <y>48.16</y>
       </point>
       <point>
-        <x>63.4142</x>
-        <y>46.465</y>
+        <x>63.41</x>
+        <y>46.4651</y>
       </point>
       <point>
-        <x>62.369</x>
+        <x>62.37</x>
         <y>45.7285</y>
       </point>
       <point>
-        <x>61.4873</x>
-        <y>45.4993</y>
+        <x>61.49</x>
+        <y>45.4994</y>
       </point>
       <point>
-        <x>61.0255</x>
-        <y>45.5155</y>
+        <x>61.03</x>
+        <y>45.5156</y>
       </point>
       <point>
-        <x>60.6084</x>
-        <y>45.5403</y>
+        <x>60.61</x>
+        <y>45.5404</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>61.6298</x>
+        <x>61.63</x>
         <y>54.0693</y>
       </point>
       <point>
-        <x>61.6201</x>
-        <y>53.9057</y>
+        <x>61.62</x>
+        <y>53.8788</y>
       </point>
       <point>
-        <x>61.5627</x>
-        <y>53.7537</y>
+        <x>61.49</x>
+        <y>53.5873</y>
       </point>
       <point>
-        <x>61.4960</x>
-        <y>53.6040</y>
+        <x>61.37</x>
+        <y>53.4775</y>
       </point>
       <point>
-        <x>61.3807</x>
-        <y>53.4895</y>
+        <x>61.26</x>
+        <y>53.363</y>
       </point>
       <point>
-        <x>61.2594</x>
-        <y>53.3794</y>
+        <x>61.11</x>
+        <y>53.2049</y>
       </point>
       <point>
-        <x>61.1452</x>
-        <y>53.2618</y>
+        <x>60.94</x>
+        <y>53.0475</y>
       </point>
       <point>
-        <x>61.0315</x>
-        <y>53.1439</y>
-      </point>
-      <point>
-        <x>60.9086</x>
-        <y>53.0471</y>
-      </point>
-      <point>
-        <x>60.7447</x>
-        <y>53.0455</y>
-      </point>
-      <point>
-        <x>60.5809</x>
+        <x>60.58</x>
         <y>53.0439</y>
       </point>
     </rightBound>
-    <predecessor ref="1386"/>
-    <successor ref="1387"/>
+    <predecessor ref="121"/>
+    <successor ref="122"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1388">
+  <lanelet id="123">
     <leftBound>
       <point>
-        <x>69.2594</x>
-        <y>45.2282</y>
+        <x>69.26</x>
+        <y>45.2283</y>
       </point>
       <point>
-        <x>69.2696</x>
-        <y>44.7273</y>
+        <x>69.27</x>
+        <y>44.7274</y>
       </point>
       <point>
-        <x>73.0652</x>
-        <y>29.8588</y>
+        <x>73.07</x>
+        <y>29.8589</y>
       </point>
       <point>
-        <x>73.1255</x>
+        <x>73.13</x>
         <y>29.4283</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.0589</x>
+        <x>65.06</x>
         <y>45.0989</y>
       </point>
       <point>
-        <x>65.0753</x>
-        <y>44.6973</y>
+        <x>65.08</x>
+        <y>44.6974</y>
       </point>
       <point>
-        <x>69.6381</x>
-        <y>29.5688</y>
+        <x>69.64</x>
+        <y>29.5689</y>
       </point>
       <point>
-        <x>69.6529</x>
+        <x>69.65</x>
         <y>29.1923</y>
       </point>
     </rightBound>
-    <predecessor ref="1389"/>
-    <successor ref="1390"/>
-    <adjacentRight ref="1391" drivingDir="same"/>
+    <predecessor ref="124"/>
+    <successor ref="125"/>
+    <adjacentRight ref="126" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1391">
+  <lanelet id="126">
     <leftBound>
       <point>
-        <x>69.2594</x>
-        <y>45.2282</y>
+        <x>69.26</x>
+        <y>45.2283</y>
       </point>
       <point>
-        <x>69.3156</x>
-        <y>42.9373</y>
+        <x>69.34</x>
+        <y>41.8703</y>
       </point>
       <point>
-        <x>69.3718</x>
-        <y>40.6465</y>
+        <x>69.44</x>
+        <y>39.0222</y>
       </point>
       <point>
-        <x>69.4280</x>
-        <y>38.3556</y>
+        <x>69.49</x>
+        <y>36.0972</y>
       </point>
       <point>
-        <x>69.4842</x>
-        <y>36.0648</y>
+        <x>69.57</x>
+        <y>33.5827</y>
       </point>
       <point>
-        <x>69.5404</x>
-        <y>33.7739</y>
-      </point>
-      <point>
-        <x>69.5966</x>
-        <y>31.4831</y>
-      </point>
-      <point>
-        <x>69.6529</x>
+        <x>69.65</x>
         <y>29.1923</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.0589</x>
+        <x>65.06</x>
         <y>45.0989</y>
       </point>
       <point>
-        <x>65.1763</x>
-        <y>42.6115</y>
+        <x>65.25</x>
+        <y>40.9723</y>
       </point>
       <point>
-        <x>65.2598</x>
-        <y>40.8449</y>
+        <x>65.47</x>
+        <y>36.4501</y>
       </point>
       <point>
-        <x>65.3432</x>
-        <y>39.0782</y>
+        <x>65.54</x>
+        <y>34.4296</y>
       </point>
       <point>
-        <x>65.4552</x>
-        <y>36.5907</y>
+        <x>65.54</x>
+        <y>33.0184</y>
       </point>
       <point>
-        <x>65.5236</x>
-        <y>34.1016</y>
-      </point>
-      <point>
-        <x>65.5833</x>
-        <y>31.6122</y>
-      </point>
-      <point>
-        <x>65.643</x>
+        <x>65.64</x>
         <y>29.1229</y>
       </point>
     </rightBound>
-    <predecessor ref="1389"/>
-    <successor ref="1392"/>
-    <adjacentLeft ref="1388" drivingDir="same"/>
-    <adjacentRight ref="1393" drivingDir="same"/>
+    <predecessor ref="124"/>
+    <successor ref="127"/>
+    <adjacentLeft ref="123" drivingDir="same"/>
+    <adjacentRight ref="128" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1394">
+  <lanelet id="129">
     <leftBound>
       <point>
-        <x>83.5394</x>
+        <x>83.54</x>
         <y>-7.3847</y>
       </point>
       <point>
-        <x>83.3930</x>
+        <x>83.25</x>
+        <y>-4.1323</y>
+      </point>
+      <point>
+        <x>83.39</x>
         <y>-5.7585</y>
       </point>
       <point>
-        <x>83.2467</x>
-        <y>-4.1322</y>
-      </point>
-      <point>
-        <x>83.1004</x>
+        <x>83.1</x>
         <y>-2.5061</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.6682</x>
+        <x>91.67</x>
         <y>-7.2545</y>
       </point>
       <point>
-        <x>91.6368</x>
-        <y>-4.3763</y>
+        <x>91.64</x>
+        <y>-4.3764</y>
       </point>
       <point>
-        <x>91.6431</x>
+        <x>91.64</x>
         <y>-3.192</y>
       </point>
       <point>
-        <x>91.5353</x>
-        <y>-2.0945</y>
+        <x>91.54</x>
+        <y>-2.0946</y>
       </point>
     </rightBound>
-    <predecessor ref="1395"/>
-    <successor ref="1396"/>
-    <successor ref="1397"/>
-    <adjacentLeft ref="1374" drivingDir="same"/>
+    <predecessor ref="130"/>
+    <successor ref="131"/>
+    <successor ref="132"/>
+    <adjacentLeft ref="109" drivingDir="same"/>
+    <stopLine>
+      <point>
+        <x>91.54</x>
+        <y>-2.0946</y>
+      </point>
+      <point>
+        <x>83.1</x>
+        <y>-2.5061</y>
+      </point>
+      <lineMarking>broad_solid</lineMarking>
+    </stopLine>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1372">
+  <lanelet id="107">
     <leftBound>
       <point>
-        <x>54.2738</x>
+        <x>54.27</x>
         <y>11.8005</y>
       </point>
       <point>
-        <x>65.0569</x>
-        <y>12.7756</y>
+        <x>65.06</x>
+        <y>12.7757</y>
       </point>
       <point>
-        <x>69.3517</x>
+        <x>69.35</x>
         <y>13.4148</y>
       </point>
       <point>
-        <x>73.7449</x>
-        <y>14.0865</y>
+        <x>73.74</x>
+        <y>14.0866</y>
       </point>
       <point>
-        <x>74.0127</x>
-        <y>14.1274</y>
+        <x>74.01</x>
+        <y>14.1275</y>
       </point>
       <point>
-        <x>74.8337</x>
+        <x>74.83</x>
         <y>14.2902</y>
       </point>
       <point>
-        <x>75.5204</x>
+        <x>75.52</x>
         <y>14.8395</y>
       </point>
       <point>
-        <x>75.8836</x>
-        <y>16.0419</y>
+        <x>75.88</x>
+        <y>16.042</y>
       </point>
       <point>
-        <x>76.2935</x>
-        <y>17.5816</y>
+        <x>76.29</x>
+        <y>17.5817</y>
       </point>
       <point>
-        <x>76.1662</x>
+        <x>76.17</x>
         <y>18.5701</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>54.2514</x>
+        <x>54.25</x>
         <y>8.5101</y>
       </point>
       <point>
-        <x>65.5323</x>
-        <y>9.6643</y>
+        <x>65.53</x>
+        <y>9.6644</y>
       </point>
       <point>
-        <x>69.8985</x>
-        <y>10.0991</y>
+        <x>69.9</x>
+        <y>10.0992</y>
       </point>
       <point>
-        <x>76.2227</x>
+        <x>76.22</x>
         <y>10.7289</y>
       </point>
       <point>
-        <x>77.5294</x>
-        <y>10.859</y>
+        <x>77.53</x>
+        <y>10.8591</y>
       </point>
       <point>
-        <x>78.836</x>
-        <y>10.9891</y>
+        <x>78.84</x>
+        <y>10.9892</y>
       </point>
       <point>
-        <x>79.7613</x>
+        <x>79.76</x>
         <y>11.4594</y>
       </point>
       <point>
-        <x>80.1486</x>
+        <x>80.15</x>
         <y>12.6329</y>
       </point>
       <point>
-        <x>80.0775</x>
-        <y>15.2181</y>
+        <x>80.08</x>
+        <y>15.2182</y>
       </point>
       <point>
-        <x>79.8911</x>
-        <y>18.953</y>
+        <x>79.89</x>
+        <y>18.9531</y>
       </point>
     </rightBound>
-    <predecessor ref="1370"/>
-    <successor ref="1398"/>
-    <adjacentRight ref="1369" drivingDir="same"/>
+    <predecessor ref="105"/>
+    <successor ref="133"/>
+    <adjacentRight ref="104" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1399">
+  <lanelet id="134">
     <leftBound>
       <point>
-        <x>76.3377</x>
-        <y>45.6281</y>
+        <x>76.34</x>
+        <y>45.6282</y>
       </point>
       <point>
-        <x>76.3149</x>
-        <y>45.8825</y>
+        <x>76.31</x>
+        <y>45.8826</y>
       </point>
       <point>
-        <x>75.7982</x>
-        <y>49.2606</y>
+        <x>75.8</x>
+        <y>49.2607</y>
       </point>
       <point>
-        <x>75.8011</x>
+        <x>75.8</x>
         <y>49.4898</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>81.0139</x>
-        <y>45.872</y>
+        <x>81.01</x>
+        <y>45.8721</y>
       </point>
       <point>
-        <x>80.7226</x>
-        <y>47.1564</y>
+        <x>80.43</x>
+        <y>48.441</y>
       </point>
       <point>
-        <x>80.4313</x>
-        <y>48.4409</y>
+        <x>80.72</x>
+        <y>47.1566</y>
       </point>
       <point>
-        <x>80.1401</x>
-        <y>49.7254</y>
+        <x>80.14</x>
+        <y>49.7255</y>
       </point>
     </rightBound>
-    <predecessor ref="1400"/>
-    <successor ref="1401"/>
-    <adjacentLeft ref="1402" drivingDir="same"/>
+    <predecessor ref="135"/>
+    <successor ref="136"/>
+    <adjacentLeft ref="137" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1374">
+  <lanelet id="109">
     <leftBound>
       <point>
-        <x>79.7218</x>
+        <x>79.72</x>
         <y>-7.5433</y>
       </point>
       <point>
-        <x>79.5042</x>
+        <x>79.29</x>
+        <y>-4.3476</y>
+      </point>
+      <point>
+        <x>79.5</x>
         <y>-5.9454</y>
       </point>
       <point>
-        <x>79.2866</x>
-        <y>-4.3475</y>
-      </point>
-      <point>
-        <x>79.0691</x>
-        <y>-2.7496</y>
+        <x>79.07</x>
+        <y>-2.7497</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>83.5394</x>
+        <x>83.54</x>
         <y>-7.3847</y>
       </point>
       <point>
-        <x>83.3930</x>
+        <x>83.25</x>
+        <y>-4.1323</y>
+      </point>
+      <point>
+        <x>83.39</x>
         <y>-5.7585</y>
       </point>
       <point>
-        <x>83.2467</x>
-        <y>-4.1322</y>
-      </point>
-      <point>
-        <x>83.1004</x>
+        <x>83.1</x>
         <y>-2.5061</y>
       </point>
     </rightBound>
-    <predecessor ref="1403"/>
-    <successor ref="1404"/>
-    <successor ref="1373"/>
-    <adjacentRight ref="1394" drivingDir="same"/>
+    <predecessor ref="138"/>
+    <successor ref="108"/>
+    <successor ref="139"/>
+    <adjacentRight ref="129" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1381">
+  <lanelet id="116">
     <leftBound>
       <point>
-        <x>139.3873</x>
-        <y>53.1633</y>
+        <x>139.39</x>
+        <y>53.1634</y>
       </point>
       <point>
-        <x>137.6122</x>
-        <y>52.3657</y>
+        <x>137.61</x>
+        <y>52.3658</y>
       </point>
       <point>
-        <x>120.719</x>
-        <y>49.1924</y>
+        <x>120.72</x>
+        <y>49.1925</y>
       </point>
       <point>
-        <x>106.507</x>
+        <x>106.51</x>
         <y>48.6353</y>
       </point>
       <point>
-        <x>92.1197</x>
-        <y>48.6711</y>
+        <x>92.12</x>
+        <y>48.6712</y>
       </point>
       <point>
-        <x>87.8414</x>
-        <y>48.4445</y>
+        <x>87.84</x>
+        <y>48.4446</y>
       </point>
       <point>
-        <x>85.6952</x>
+        <x>85.7</x>
         <y>48.2867</y>
       </point>
       <point>
-        <x>82.5828</x>
+        <x>82.58</x>
         <y>48.0245</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>137.7471</x>
-        <y>57.2245</y>
+        <x>137.75</x>
+        <y>57.2246</y>
       </point>
       <point>
-        <x>136.0139</x>
-        <y>56.629</y>
+        <x>136.01</x>
+        <y>56.6291</y>
       </point>
       <point>
-        <x>114.062</x>
+        <x>114.06</x>
         <y>54.7991</y>
       </point>
       <point>
-        <x>103.1516</x>
-        <y>53.882</y>
+        <x>103.15</x>
+        <y>53.8821</y>
       </point>
       <point>
-        <x>92.2412</x>
-        <y>52.9649</y>
+        <x>92.24</x>
+        <y>52.965</y>
       </point>
       <point>
-        <x>87.7881</x>
+        <x>87.79</x>
         <y>52.702</y>
       </point>
       <point>
-        <x>83.754</x>
-        <y>52.6022</y>
+        <x>83.75</x>
+        <y>52.6023</y>
       </point>
       <point>
-        <x>82.2861</x>
+        <x>82.29</x>
         <y>52.5176</y>
       </point>
     </rightBound>
-    <successor ref="1380"/>
-    <successor ref="1383"/>
+    <successor ref="115"/>
+    <successor ref="118"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1403">
+  <lanelet id="138">
     <leftBound>
       <point>
-        <x>82.8663</x>
+        <x>82.87</x>
         <y>-37.8471</y>
       </point>
       <point>
-        <x>82.5465</x>
-        <y>-34.8167</y>
+        <x>82.59</x>
+        <y>-35.2878</y>
       </point>
       <point>
-        <x>82.2544</x>
-        <y>-31.7835</y>
+        <x>82.31</x>
+        <y>-32.2969</y>
       </point>
       <point>
-        <x>81.9532</x>
-        <y>-28.7511</y>
+        <x>81.06</x>
+        <y>-19.9400</y>
       </point>
       <point>
-        <x>81.6519</x>
-        <y>-25.7188</y>
+        <x>79.97</x>
+        <y>-8.7789</y>
       </point>
       <point>
-        <x>81.3506</x>
-        <y>-22.6865</y>
-      </point>
-      <point>
-        <x>81.0493</x>
-        <y>-19.6542</y>
-      </point>
-      <point>
-        <x>80.7480</x>
-        <y>-16.6219</y>
-      </point>
-      <point>
-        <x>80.4467</x>
-        <y>-13.5896</y>
-      </point>
-      <point>
-        <x>80.1455</x>
-        <y>-10.5573</y>
-      </point>
-      <point>
-        <x>79.7218</x>
+        <x>79.72</x>
         <y>-7.5433</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>86.4356</x>
-        <y>-37.989</y>
+        <x>86.44</x>
+        <y>-37.9890</y>
       </point>
       <point>
-        <x>86.2111</x>
-        <y>-34.9227</y>
+        <x>85.85</x>
+        <y>-29.9961</y>
       </point>
       <point>
-        <x>85.9866</x>
-        <y>-31.8564</y>
+        <x>85.01</x>
+        <y>-22.7264</y>
       </point>
       <point>
-        <x>85.7122</x>
-        <y>-28.7948</y>
+        <x>84.5</x>
+        <y>-18.1041</y>
       </point>
       <point>
-        <x>85.3607</x>
-        <y>-25.7404</y>
+        <x>84.06</x>
+        <y>-13.2177</y>
       </point>
       <point>
-        <x>85.0094</x>
-        <y>-22.6861</y>
-      </point>
-      <point>
-        <x>84.6723</x>
-        <y>-19.6301</y>
-      </point>
-      <point>
-        <x>84.3660</x>
-        <y>-16.5710</y>
-      </point>
-      <point>
-        <x>84.0904</x>
-        <y>-13.5089</y>
-      </point>
-      <point>
-        <x>83.8149</x>
-        <y>-10.4468</y>
-      </point>
-      <point>
-        <x>83.5394</x>
+        <x>83.54</x>
         <y>-7.3847</y>
       </point>
     </rightBound>
-    <successor ref="1374"/>
-    <adjacentRight ref="1395" drivingDir="same"/>
+    <successor ref="109"/>
+    <adjacentRight ref="130" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1366">
+  <lanelet id="102">
     <leftBound>
       <point>
-        <x>66.6511</x>
-        <y>-3.5037</y>
+        <x>66.65</x>
+        <y>-3.5038</y>
       </point>
       <point>
-        <x>66.772</x>
-        <y>-5.4521</y>
+        <x>66.75</x>
+        <y>-4.7694</y>
       </point>
       <point>
-        <x>66.7115</x>
-        <y>-4.4779</y>
+        <x>66.77</x>
+        <y>-5.5391</y>
       </point>
       <point>
-        <x>66.8324</x>
+        <x>66.83</x>
         <y>-6.4263</y>
       </point>
       <point>
-        <x>66.8529</x>
+        <x>66.85</x>
         <y>-7.2565</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>57.8681</x>
+        <x>57.87</x>
         <y>-3.8637</y>
       </point>
       <point>
-        <x>57.8754</x>
-        <y>-4.0045</y>
+        <x>57.88</x>
+        <y>-4.0046</y>
       </point>
       <point>
-        <x>58.9239</x>
+        <x>58.92</x>
         <y>-5.7754</y>
       </point>
       <point>
-        <x>59.4215</x>
+        <x>59.42</x>
         <y>-7.1035</y>
       </point>
       <point>
-        <x>59.4792</x>
+        <x>59.48</x>
         <y>-7.3059</y>
       </point>
     </rightBound>
-    <predecessor ref="1376"/>
-    <predecessor ref="1363"/>
-    <predecessor ref="1367"/>
-    <successor ref="1405"/>
-    <adjacentLeft ref="1406" drivingDir="same"/>
+    <predecessor ref="111"/>
+    <predecessor ref="100"/>
+    <predecessor ref="140"/>
+    <successor ref="141"/>
+    <adjacentLeft ref="142" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1406">
+  <lanelet id="142">
     <leftBound>
       <point>
-        <x>70.6866</x>
+        <x>70.69</x>
         <y>-3.1909</y>
       </point>
       <point>
-        <x>70.6780</x>
-        <y>-4.1719</y>
+        <x>70.68</x>
+        <y>-4.3911</y>
       </point>
       <point>
-        <x>70.6695</x>
-        <y>-5.1530</y>
+        <x>70.68</x>
+        <y>-5.2891</y>
       </point>
       <point>
-        <x>70.6610</x>
-        <y>-6.1341</y>
+        <x>70.67</x>
+        <y>-6.0588</y>
       </point>
       <point>
-        <x>70.6525</x>
+        <x>70.65</x>
         <y>-7.1152</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>66.6511</x>
-        <y>-3.5037</y>
+        <x>66.65</x>
+        <y>-3.5038</y>
       </point>
       <point>
-        <x>66.772</x>
-        <y>-5.4521</y>
+        <x>66.75</x>
+        <y>-4.7694</y>
       </point>
       <point>
-        <x>66.7115</x>
-        <y>-4.4779</y>
+        <x>66.77</x>
+        <y>-5.5391</y>
       </point>
       <point>
-        <x>66.8324</x>
+        <x>66.83</x>
         <y>-6.4263</y>
       </point>
       <point>
-        <x>66.8529</x>
+        <x>66.85</x>
         <y>-7.2565</y>
       </point>
     </rightBound>
-    <predecessor ref="1368"/>
-    <predecessor ref="1407"/>
-    <successor ref="1408"/>
-    <adjacentRight ref="1366" drivingDir="same"/>
+    <predecessor ref="103"/>
+    <predecessor ref="143"/>
+    <successor ref="144"/>
+    <adjacentRight ref="102" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1409">
+  <lanelet id="145">
     <leftBound>
       <point>
-        <x>68.9068</x>
+        <x>68.91</x>
         <y>57.6173</y>
       </point>
       <point>
-        <x>68.9441</x>
+        <x>68.94</x>
         <y>53.4477</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.1626</x>
+        <x>65.16</x>
         <y>57.7089</y>
       </point>
       <point>
-        <x>65.1824</x>
-        <y>53.9093</y>
+        <x>65.18</x>
+        <y>53.9094</y>
       </point>
     </rightBound>
-    <successor ref="1410"/>
-    <adjacentRight ref="1386" drivingDir="same"/>
+    <successor ref="146"/>
+    <adjacentRight ref="121" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1402">
+  <lanelet id="137">
     <leftBound>
       <point>
-        <x>71.5547</x>
+        <x>71.55</x>
         <y>45.4195</y>
       </point>
       <point>
-        <x>71.5453</x>
-        <y>45.6884</y>
+        <x>71.55</x>
+        <y>45.6885</y>
       </point>
       <point>
-        <x>70.896</x>
+        <x>70.9</x>
         <y>49.6561</y>
       </point>
       <point>
-        <x>70.8968</x>
+        <x>70.9</x>
         <y>49.9556</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>76.3377</x>
-        <y>45.6281</y>
+        <x>76.34</x>
+        <y>45.6282</y>
       </point>
       <point>
-        <x>76.3149</x>
-        <y>45.8825</y>
+        <x>76.31</x>
+        <y>45.8826</y>
       </point>
       <point>
-        <x>75.7982</x>
-        <y>49.2606</y>
+        <x>75.8</x>
+        <y>49.2607</y>
       </point>
       <point>
-        <x>75.8011</x>
+        <x>75.8</x>
         <y>49.4898</y>
       </point>
     </rightBound>
-    <predecessor ref="1411"/>
-    <successor ref="1412"/>
-    <adjacentRight ref="1399" drivingDir="same"/>
+    <predecessor ref="147"/>
+    <successor ref="148"/>
+    <adjacentRight ref="134" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1413">
+  <lanelet id="149">
     <leftBound>
       <point>
-        <x>65.849</x>
-        <y>21.791</y>
+        <x>65.85</x>
+        <y>21.7911</y>
       </point>
       <point>
-        <x>65.1189</x>
+        <x>65.12</x>
         <y>15.9457</y>
       </point>
       <point>
-        <x>64.315</x>
-        <y>14.5756</y>
+        <x>64.32</x>
+        <y>14.5757</y>
       </point>
       <point>
-        <x>62.9939</x>
+        <x>62.99</x>
         <y>13.7527</y>
       </point>
       <point>
-        <x>60.2413</x>
+        <x>60.24</x>
         <y>13.0444</y>
       </point>
       <point>
-        <x>55.5468</x>
-        <y>11.9969</y>
+        <x>55.55</x>
+        <y>11.997</y>
       </point>
       <point>
-        <x>52.9375</x>
+        <x>52.94</x>
         <y>11.7859</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>57.6222</x>
+        <x>57.62</x>
         <y>22.1391</y>
       </point>
       <point>
-        <x>57.4241</x>
-        <y>21.8171</y>
+        <x>57.42</x>
+        <y>21.8172</y>
       </point>
       <point>
-        <x>56.0853</x>
-        <y>20.6182</y>
+        <x>56.09</x>
+        <y>20.6183</y>
       </point>
       <point>
-        <x>56.7547</x>
+        <x>56.75</x>
         <y>21.2177</y>
       </point>
       <point>
-        <x>55.4159</x>
+        <x>55.42</x>
         <y>20.0188</y>
       </point>
       <point>
-        <x>52.9577</x>
-        <y>18.3064</y>
+        <x>52.96</x>
+        <y>18.3065</y>
       </point>
       <point>
-        <x>52.676</x>
+        <x>52.68</x>
         <y>18.167</y>
       </point>
     </rightBound>
-    <predecessor ref="1414"/>
-    <successor ref="1416"/>
+    <predecessor ref="150"/>
+    <successor ref="151"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1417">
+  <lanelet id="152">
     <leftBound>
       <point>
-        <x>0.3035</x>
-        <y>16.4973</y>
+        <x>0.3</x>
+        <y>16.4974</y>
       </point>
       <point>
-        <x>4.9877</x>
-        <y>15.3668</y>
+        <x>9.54</x>
+        <y>14.267</y>
       </point>
       <point>
-        <x>9.6866</x>
-        <y>14.3031</y>
+        <x>15.94</x>
+        <y>13.2214</y>
       </point>
       <point>
-        <x>14.4366</x>
-        <y>13.5047</y>
+        <x>22.44</x>
+        <y>12.8582</y>
       </point>
       <point>
-        <x>19.2309</x>
-        <y>13.0502</y>
+        <x>29.66</x>
+        <y>12.589</y>
       </point>
       <point>
-        <x>24.0430</x>
-        <y>12.8071</y>
+        <x>38.49</x>
+        <y>12.2361</y>
       </point>
       <point>
-        <x>28.8581</x>
-        <y>12.6195</y>
+        <x>46.64</x>
+        <y>11.9724</y>
       </point>
       <point>
-        <x>33.6737</x>
-        <y>12.4432</y>
+        <x>49.5</x>
+        <y>11.928</y>
       </point>
       <point>
-        <x>38.4893</x>
-        <y>12.2683</y>
-      </point>
-      <point>
-        <x>43.3049</x>
-        <y>12.0934</y>
-      </point>
-      <point>
-        <x>48.1208</x>
-        <y>11.9293</y>
-      </point>
-      <point>
-        <x>52.9375</x>
+        <x>52.94</x>
         <y>11.7859</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>0.0858</x>
+        <x>0.09</x>
         <y>13.6564</y>
       </point>
       <point>
-        <x>4.7610</x>
-        <y>12.4031</y>
+        <x>8.05</x>
+        <y>11.5222</y>
       </point>
       <point>
-        <x>9.4914</x>
-        <y>11.3959</y>
+        <x>14.5</x>
+        <y>10.5304</y>
       </point>
       <point>
-        <x>14.2686</x>
-        <y>10.6357</y>
+        <x>21.34</x>
+        <y>9.9786</y>
       </point>
       <point>
-        <x>19.0866</x>
-        <y>10.1715</y>
+        <x>27.78</x>
+        <y>9.463</y>
       </point>
       <point>
-        <x>23.9106</x>
-        <y>9.7741</y>
+        <x>35.29</x>
+        <y>9.1572</y>
       </point>
       <point>
-        <x>28.7403</x>
-        <y>9.4640</y>
+        <x>42.31</x>
+        <y>8.8964</y>
       </point>
       <point>
-        <x>33.5753</x>
-        <y>9.2369</y>
+        <x>49.88</x>
+        <y>8.5863</y>
       </point>
       <point>
-        <x>38.4120</x>
-        <y>9.0483</y>
-      </point>
-      <point>
-        <x>43.2485</x>
-        <y>8.8554</y>
-      </point>
-      <point>
-        <x>48.0856</x>
-        <y>8.6793</y>
-      </point>
-      <point>
-        <x>52.9238</x>
-        <y>8.5332</y>
+        <x>52.92</x>
+        <y>8.5333</y>
       </point>
     </rightBound>
-    <successor ref="1370"/>
-    <adjacentLeft ref="1416" drivingDir="opposite"/>
-    <adjacentRight ref="1418" drivingDir="same"/>
+    <successor ref="105"/>
+    <adjacentLeft ref="151" drivingDir="opposite"/>
+    <adjacentRight ref="153" drivingDir="same"/>
+    <stopLine>
+      <point>
+        <x>52.92</x>
+        <y>8.5333</y>
+      </point>
+      <point>
+        <x>52.94</x>
+        <y>11.7859</y>
+      </point>
+      <lineMarking>broad_solid</lineMarking>
+    </stopLine>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1416">
+  <lanelet id="151">
     <leftBound>
       <point>
-        <x>52.9375</x>
+        <x>52.94</x>
         <y>11.7859</y>
       </point>
       <point>
-        <x>48.1208</x>
-        <y>11.9293</y>
+        <x>49.5</x>
+        <y>11.928</y>
       </point>
       <point>
-        <x>43.3049</x>
-        <y>12.0934</y>
+        <x>46.64</x>
+        <y>11.9724</y>
       </point>
       <point>
-        <x>38.4893</x>
-        <y>12.2683</y>
+        <x>38.49</x>
+        <y>12.2361</y>
       </point>
       <point>
-        <x>33.6737</x>
-        <y>12.4432</y>
+        <x>29.66</x>
+        <y>12.589</y>
       </point>
       <point>
-        <x>28.8581</x>
-        <y>12.6195</y>
+        <x>22.44</x>
+        <y>12.8582</y>
       </point>
       <point>
-        <x>24.0430</x>
-        <y>12.8071</y>
+        <x>15.94</x>
+        <y>13.2214</y>
       </point>
       <point>
-        <x>19.2309</x>
-        <y>13.0502</y>
+        <x>9.54</x>
+        <y>14.267</y>
       </point>
       <point>
-        <x>14.4366</x>
-        <y>13.5047</y>
-      </point>
-      <point>
-        <x>9.6866</x>
-        <y>14.3031</y>
-      </point>
-      <point>
-        <x>4.9877</x>
-        <y>15.3668</y>
-      </point>
-      <point>
-        <x>0.3035</x>
-        <y>16.4973</y>
+        <x>0.3</x>
+        <y>16.4974</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>52.676</x>
+        <x>52.68</x>
         <y>18.167</y>
       </point>
       <point>
-        <x>52.523</x>
+        <x>52.52</x>
         <y>18.0846</y>
       </point>
       <point>
-        <x>49.5815</x>
-        <y>16.719</y>
+        <x>49.58</x>
+        <y>16.7191</y>
       </point>
       <point>
-        <x>46.1885</x>
+        <x>46.19</x>
         <y>15.9576</y>
       </point>
       <point>
-        <x>42.0584</x>
+        <x>42.06</x>
         <y>15.6116</y>
       </point>
       <point>
-        <x>37.4692</x>
-        <y>15.7604</y>
-      </point>
-      <point>
-        <x>32.5114</x>
+        <x>32.51</x>
         <y>15.8152</y>
       </point>
       <point>
-        <x>25.968</x>
-        <y>16.1432</y>
+        <x>14.96</x>
+        <y>16.847</y>
       </point>
       <point>
-        <x>14.9586</x>
-        <y>16.8469</y>
-      </point>
-      <point>
-        <x>10.2827</x>
+        <x>10.28</x>
         <y>17.5046</y>
       </point>
       <point>
-        <x>1.2342</x>
-        <y>20.1805</y>
-      </point>
-      <point>
-        <x>0.8114</x>
-        <y>20.3004</y>
+        <x>0.81</x>
+        <y>20.3005</y>
       </point>
     </rightBound>
-    <predecessor ref="1413"/>
-    <predecessor ref="1375"/>
-    <adjacentLeft ref="1417" drivingDir="opposite"/>
+    <predecessor ref="149"/>
+    <predecessor ref="110"/>
+    <adjacentLeft ref="152" drivingDir="opposite"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1364">
+  <lanelet id="154">
     <leftBound>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
       <point>
-        <x>91.8329</x>
-        <y>11.9992</y>
+        <x>91.83</x>
+        <y>11.9993</y>
       </point>
       <point>
-        <x>55.9539</x>
-        <y>11.8156</y>
+        <x>55.95</x>
+        <y>11.8157</y>
       </point>
       <point>
-        <x>55.1329</x>
+        <x>55.13</x>
         <y>11.86</y>
       </point>
       <point>
-        <x>54.2738</x>
+        <x>54.27</x>
         <y>11.8005</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.3296</x>
-        <y>18.9999</y>
+        <x>91.33</x>
+        <y>19.0</y>
       </point>
       <point>
-        <x>90.6201</x>
-        <y>18.8369</y>
+        <x>90.62</x>
+        <y>18.837</y>
       </point>
       <point>
-        <x>75.5389</x>
-        <y>17.8124</y>
+        <x>75.54</x>
+        <y>17.8125</y>
       </point>
       <point>
-        <x>54.3246</x>
-        <y>18.1314</y>
+        <x>54.32</x>
+        <y>18.1315</y>
       </point>
       <point>
-        <x>53.9893</x>
-        <y>18.0708</y>
+        <x>53.99</x>
+        <y>18.0709</y>
       </point>
     </rightBound>
-    <predecessor ref="1365"/>
-    <successor ref="1375"/>
-    <adjacentLeft ref="1419" drivingDir="opposite"/>
+    <predecessor ref="101"/>
+    <successor ref="110"/>
+    <adjacentLeft ref="155" drivingDir="opposite"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1379">
+  <lanelet id="114">
     <leftBound>
       <point>
-        <x>80.4211</x>
+        <x>80.42</x>
         <y>21.924</y>
       </point>
       <point>
-        <x>78.7425</x>
-        <y>28.0386</y>
+        <x>79.82</x>
+        <y>24.0505</y>
       </point>
       <point>
-        <x>79.0782</x>
-        <y>26.8156</y>
+        <x>79.33</x>
+        <y>25.9043</y>
       </point>
       <point>
-        <x>79.4139</x>
-        <y>25.5927</y>
-      </point>
-      <point>
-        <x>79.7496</x>
-        <y>24.3698</y>
-      </point>
-      <point>
-        <x>80.0853</x>
-        <y>23.1469</y>
-      </point>
-      <point>
-        <x>78.4067</x>
+        <x>78.41</x>
         <y>29.2615</y>
       </point>
       <point>
-        <x>78.3917</x>
-        <y>29.41</y>
+        <x>78.39</x>
+        <y>29.4101</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>87.451</x>
-        <y>22.677</y>
+        <x>87.45</x>
+        <y>22.6771</y>
       </point>
       <point>
-        <x>87.3548</x>
+        <x>87.35</x>
         <y>23.3296</y>
       </point>
       <point>
-        <x>86.6738</x>
-        <y>24.1857</y>
+        <x>86.67</x>
+        <y>24.1858</y>
       </point>
       <point>
-        <x>86.0943</x>
-        <y>25.1706</y>
+        <x>84.6</x>
+        <y>27.9476</y>
       </point>
       <point>
-        <x>84.5961</x>
-        <y>27.9475</y>
-      </point>
-      <point>
-        <x>84.4512</x>
-        <y>28.2509</y>
-      </point>
-      <point>
-        <x>84.3965</x>
-        <y>28.4021</y>
-      </point>
-      <point>
-        <x>84.3756</x>
-        <y>28.4523</y>
+        <x>84.38</x>
+        <y>28.4524</y>
       </point>
     </rightBound>
-    <predecessor ref="1378"/>
-    <successor ref="1400"/>
-    <adjacentRight ref="1420" drivingDir="opposite"/>
+    <predecessor ref="113"/>
+    <successor ref="135"/>
+    <adjacentRight ref="156" drivingDir="opposite"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1421">
+  <lanelet id="157">
     <leftBound>
       <point>
-        <x>54.2514</x>
+        <x>54.25</x>
         <y>8.5101</y>
       </point>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>54.7412</x>
-        <y>-0.1868</y>
+        <x>54.74</x>
+        <y>-0.1869</y>
       </point>
       <point>
-        <x>94.3076</x>
+        <x>94.31</x>
         <y>2.8168</y>
       </point>
     </rightBound>
-    <predecessor ref="1377"/>
-    <successor ref="1422"/>
-    <adjacentLeft ref="1419" drivingDir="same"/>
+    <predecessor ref="112"/>
+    <successor ref="158"/>
+    <adjacentLeft ref="155" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1368">
+  <lanelet id="103">
     <leftBound>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
       <point>
-        <x>85.3698</x>
-        <y>10.5929</y>
+        <x>85.37</x>
+        <y>10.593</y>
       </point>
       <point>
-        <x>79.3293</x>
-        <y>9.4571</y>
+        <x>79.33</x>
+        <y>9.4572</y>
       </point>
       <point>
-        <x>77.0965</x>
+        <x>77.1</x>
         <y>9.0229</y>
       </point>
       <point>
-        <x>74.8637</x>
-        <y>8.5886</y>
+        <x>74.86</x>
+        <y>8.5887</y>
       </point>
       <point>
-        <x>72.1209</x>
+        <x>72.12</x>
         <y>4.2116</y>
       </point>
       <point>
-        <x>70.767</x>
+        <x>70.77</x>
         <y>0.0245</y>
       </point>
       <point>
-        <x>70.6866</x>
+        <x>70.69</x>
         <y>-3.1909</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.3296</x>
-        <y>18.9999</y>
+        <x>91.33</x>
+        <y>19.0</y>
       </point>
       <point>
-        <x>84.8935</x>
+        <x>84.89</x>
         <y>17.4556</y>
       </point>
       <point>
-        <x>74.3726</x>
-        <y>14.4605</y>
+        <x>74.37</x>
+        <y>14.4606</y>
       </point>
       <point>
-        <x>70.274</x>
+        <x>70.27</x>
         <y>12.4086</y>
       </point>
       <point>
-        <x>68.5597</x>
-        <y>9.1445</y>
+        <x>68.56</x>
+        <y>9.1446</y>
       </point>
       <point>
-        <x>67.4245</x>
-        <y>6.0985</y>
+        <x>67.42</x>
+        <y>6.0986</y>
       </point>
       <point>
-        <x>66.5828</x>
+        <x>66.58</x>
         <y>0.1135</y>
       </point>
       <point>
-        <x>66.6511</x>
-        <y>-3.5037</y>
+        <x>66.65</x>
+        <y>-3.5038</y>
       </point>
     </rightBound>
-    <predecessor ref="1365"/>
-    <successor ref="1406"/>
-    <adjacentRight ref="1363" drivingDir="same"/>
+    <predecessor ref="101"/>
+    <successor ref="142"/>
+    <adjacentRight ref="100" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1367">
+  <lanelet id="140">
     <leftBound>
       <point>
-        <x>65.9392</x>
-        <y>18.3548</y>
+        <x>65.94</x>
+        <y>18.3549</y>
       </point>
       <point>
-        <x>66.6511</x>
-        <y>-3.5037</y>
+        <x>66.65</x>
+        <y>-3.5038</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>57.764</x>
+        <x>57.76</x>
         <y>18.5102</y>
       </point>
       <point>
-        <x>57.8681</x>
+        <x>57.87</x>
         <y>-3.8637</y>
       </point>
     </rightBound>
-    <predecessor ref="1415"/>
-    <successor ref="1366"/>
-    <adjacentLeft ref="1407" drivingDir="same"/>
+    <predecessor ref="159"/>
+    <successor ref="102"/>
+    <adjacentLeft ref="143" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1423">
+  <lanelet id="160">
     <leftBound>
       <point>
-        <x>74.5388</x>
+        <x>74.54</x>
         <y>18.2174</y>
       </point>
       <point>
-        <x>75.6183</x>
-        <y>16.3786</y>
+        <x>74.57</x>
+        <y>17.5824</y>
       </point>
       <point>
-        <x>77.0788</x>
-        <y>14.6943</y>
+        <x>76.74</x>
+        <y>15.0832</y>
       </point>
       <point>
-        <x>78.5450</x>
-        <y>13.0165</y>
+        <x>77.69</x>
+        <y>13.9285</y>
       </point>
       <point>
-        <x>79.6672</x>
-        <y>12.2258</y>
+        <x>78.52</x>
+        <y>13.0371</y>
       </point>
       <point>
-        <x>81.7608</x>
-        <y>11.7267</y>
+        <x>80.27</x>
+        <y>11.8039</y>
       </point>
       <point>
-        <x>83.9883</x>
-        <y>11.6762</y>
+        <x>81.8</x>
+        <y>11.7218</y>
       </point>
       <point>
-        <x>86.2174</x>
-        <y>11.7081</y>
+        <x>83.01</x>
+        <y>11.6624</y>
       </point>
       <point>
-        <x>88.4464</x>
-        <y>11.7399</y>
+        <x>90.33</x>
+        <y>11.7669</y>
       </point>
       <point>
-        <x>90.6730</x>
-        <y>11.8086</y>
-      </point>
-      <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>70.1578</x>
-        <y>18.3701</y>
+        <x>70.16</x>
+        <y>18.3702</y>
       </point>
       <point>
-        <x>70.238</x>
+        <x>70.24</x>
         <y>17.1671</y>
       </point>
       <point>
-        <x>70.9763</x>
-        <y>12.4807</y>
+        <x>70.98</x>
+        <y>12.4808</y>
       </point>
       <point>
-        <x>71.9003</x>
-        <y>8.8482</y>
+        <x>71.9</x>
+        <y>8.8483</y>
       </point>
       <point>
-        <x>73.1981</x>
-        <y>6.6093</y>
+        <x>73.2</x>
+        <y>6.6094</y>
       </point>
       <point>
-        <x>75.3995</x>
+        <x>75.4</x>
         <y>4.8909</y>
       </point>
       <point>
-        <x>78.2636</x>
-        <y>3.391</y>
+        <x>78.26</x>
+        <y>3.3911</y>
       </point>
       <point>
-        <x>80.6828</x>
-        <y>3.3907</y>
+        <x>87.94</x>
+        <y>3.085</y>
       </point>
       <point>
-        <x>87.9416</x>
-        <y>3.0849</y>
+        <x>92.25</x>
+        <y>2.6286</y>
       </point>
       <point>
-        <x>92.2462</x>
-        <y>2.6285</y>
-      </point>
-      <point>
-        <x>94.3076</x>
+        <x>94.31</x>
         <y>2.8168</y>
       </point>
     </rightBound>
-    <predecessor ref="1424"/>
-    <successor ref="1422"/>
+    <predecessor ref="161"/>
+    <successor ref="158"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1395">
+  <lanelet id="130">
     <leftBound>
       <point>
-        <x>86.4356</x>
-        <y>-37.989</y>
+        <x>86.44</x>
+        <y>-37.9890</y>
       </point>
       <point>
-        <x>86.2111</x>
-        <y>-34.9227</y>
+        <x>85.85</x>
+        <y>-29.9961</y>
       </point>
       <point>
-        <x>85.9866</x>
-        <y>-31.8564</y>
+        <x>85.01</x>
+        <y>-22.7264</y>
       </point>
       <point>
-        <x>85.7122</x>
-        <y>-28.7948</y>
+        <x>84.5</x>
+        <y>-18.1041</y>
       </point>
       <point>
-        <x>85.3607</x>
-        <y>-25.7404</y>
+        <x>84.06</x>
+        <y>-13.2177</y>
       </point>
       <point>
-        <x>85.0094</x>
-        <y>-22.6861</y>
-      </point>
-      <point>
-        <x>84.6723</x>
-        <y>-19.6301</y>
-      </point>
-      <point>
-        <x>84.3660</x>
-        <y>-16.5710</y>
-      </point>
-      <point>
-        <x>84.0904</x>
-        <y>-13.5089</y>
-      </point>
-      <point>
-        <x>83.8149</x>
-        <y>-10.4468</y>
-      </point>
-      <point>
-        <x>83.5394</x>
+        <x>83.54</x>
         <y>-7.3847</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.5417</x>
+        <x>91.54</x>
         <y>-38.4137</y>
       </point>
       <point>
-        <x>91.5302</x>
-        <y>-33.297</y>
+        <x>91.53</x>
+        <y>-33.2970</y>
       </point>
       <point>
-        <x>91.1489</x>
+        <x>91.15</x>
         <y>-32.0457</y>
       </point>
       <point>
-        <x>91.181</x>
+        <x>91.18</x>
         <y>-30.978</y>
       </point>
       <point>
-        <x>91.5659</x>
+        <x>91.57</x>
         <y>-29.7998</y>
       </point>
       <point>
-        <x>91.5904</x>
-        <y>-26.0488</y>
-      </point>
-      <point>
-        <x>91.6093</x>
-        <y>-21.7077</y>
-      </point>
-      <point>
-        <x>91.6308</x>
-        <y>-16.9892</y>
-      </point>
-      <point>
-        <x>91.6177</x>
-        <y>-11.4096</y>
-      </point>
-      <point>
-        <x>91.6731</x>
-        <y>-7.7033</y>
-      </point>
-      <point>
-        <x>91.6682</x>
+        <x>91.67</x>
         <y>-7.2545</y>
       </point>
     </rightBound>
-    <successor ref="1394"/>
-    <adjacentLeft ref="1403" drivingDir="same"/>
+    <successor ref="129"/>
+    <adjacentLeft ref="138" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1404">
+  <lanelet id="139">
     <leftBound>
       <point>
-        <x>79.0691</x>
-        <y>-2.7496</y>
+        <x>79.07</x>
+        <y>-2.7497</y>
       </point>
       <point>
-        <x>76.1662</x>
+        <x>76.17</x>
         <y>18.5701</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>83.1004</x>
+        <x>83.1</x>
         <y>-2.5061</y>
       </point>
       <point>
-        <x>79.8911</x>
-        <y>18.953</y>
+        <x>79.89</x>
+        <y>18.9531</y>
       </point>
     </rightBound>
-    <predecessor ref="1374"/>
-    <successor ref="1398"/>
-    <adjacentRight ref="1396" drivingDir="same"/>
+    <predecessor ref="109"/>
+    <successor ref="133"/>
+    <adjacentRight ref="131" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1407">
+  <lanelet id="143">
     <leftBound>
       <point>
-        <x>70.1578</x>
-        <y>18.3701</y>
+        <x>70.16</x>
+        <y>18.3702</y>
       </point>
       <point>
-        <x>70.6866</x>
+        <x>70.69</x>
         <y>-3.1909</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.9392</x>
-        <y>18.3548</y>
+        <x>65.94</x>
+        <y>18.3549</y>
       </point>
       <point>
-        <x>66.6511</x>
-        <y>-3.5037</y>
+        <x>66.65</x>
+        <y>-3.5038</y>
       </point>
     </rightBound>
-    <predecessor ref="1425"/>
-    <successor ref="1406"/>
-    <adjacentRight ref="1367" drivingDir="same"/>
+    <predecessor ref="162"/>
+    <successor ref="142"/>
+    <adjacentRight ref="140" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1396">
+  <lanelet id="131">
     <leftBound>
       <point>
-        <x>83.1004</x>
+        <x>83.1</x>
         <y>-2.5061</y>
       </point>
       <point>
-        <x>79.8911</x>
-        <y>18.953</y>
+        <x>79.89</x>
+        <y>18.9531</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.5353</x>
-        <y>-2.0945</y>
+        <x>91.54</x>
+        <y>-2.0946</y>
       </point>
       <point>
-        <x>87.924</x>
-        <y>19.8083</y>
+        <x>87.92</x>
+        <y>19.8084</y>
       </point>
     </rightBound>
-    <predecessor ref="1394"/>
-    <successor ref="1371"/>
-    <adjacentLeft ref="1404" drivingDir="same"/>
+    <predecessor ref="129"/>
+    <successor ref="106"/>
+    <adjacentLeft ref="139" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1419">
+  <lanelet id="155">
     <leftBound>
       <point>
-        <x>54.2738</x>
+        <x>54.27</x>
         <y>11.8005</y>
       </point>
       <point>
-        <x>55.1329</x>
+        <x>55.13</x>
         <y>11.86</y>
       </point>
       <point>
-        <x>55.9539</x>
-        <y>11.8156</y>
+        <x>55.95</x>
+        <y>11.8157</y>
       </point>
       <point>
-        <x>91.8329</x>
-        <y>11.9992</y>
+        <x>91.83</x>
+        <y>11.9993</y>
       </point>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>54.2514</x>
+        <x>54.25</x>
         <y>8.5101</y>
       </point>
       <point>
-        <x>55.4836</x>
+        <x>55.48</x>
         <y>8.5487</y>
       </point>
       <point>
-        <x>74.4018</x>
+        <x>74.4</x>
         <y>5.5564</y>
       </point>
       <point>
-        <x>93.3201</x>
+        <x>93.32</x>
         <y>2.5641</y>
       </point>
       <point>
-        <x>94.3076</x>
+        <x>94.31</x>
         <y>2.8168</y>
       </point>
     </rightBound>
-    <predecessor ref="1370"/>
-    <successor ref="1422"/>
-    <adjacentLeft ref="1364" drivingDir="opposite"/>
-    <adjacentRight ref="1421" drivingDir="same"/>
+    <predecessor ref="105"/>
+    <successor ref="158"/>
+    <adjacentLeft ref="154" drivingDir="opposite"/>
+    <adjacentRight ref="157" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1410">
+  <lanelet id="146">
     <leftBound>
       <point>
-        <x>68.9441</x>
+        <x>68.94</x>
         <y>53.4477</y>
       </point>
       <point>
-        <x>68.9485</x>
+        <x>68.95</x>
         <y>53.2692</y>
       </point>
       <point>
-        <x>69.0826</x>
+        <x>69.08</x>
         <y>51.609</y>
       </point>
       <point>
-        <x>69.2166</x>
-        <y>49.9488</y>
+        <x>69.22</x>
+        <y>49.9489</y>
       </point>
       <point>
-        <x>69.2096</x>
-        <y>49.7622</y>
+        <x>69.21</x>
+        <y>49.7623</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.1824</x>
-        <y>53.9093</y>
+        <x>65.18</x>
+        <y>53.9094</y>
       </point>
       <point>
-        <x>65.1433</x>
-        <y>53.3065</y>
+        <x>65.14</x>
+        <y>53.3066</y>
       </point>
       <point>
-        <x>64.9934</x>
+        <x>64.99</x>
         <y>50.3539</y>
       </point>
       <point>
-        <x>65.0427</x>
+        <x>65.04</x>
         <y>49.9223</y>
       </point>
       <point>
-        <x>65.0466</x>
+        <x>65.05</x>
         <y>49.6576</y>
       </point>
     </rightBound>
-    <predecessor ref="1409"/>
-    <successor ref="1389"/>
-    <adjacentRight ref="1426" drivingDir="same"/>
+    <predecessor ref="145"/>
+    <successor ref="124"/>
+    <adjacentRight ref="163" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1386">
+  <lanelet id="121">
     <leftBound>
       <point>
-        <x>65.1626</x>
+        <x>65.16</x>
         <y>57.7089</y>
       </point>
       <point>
-        <x>65.1824</x>
-        <y>53.9093</y>
+        <x>65.18</x>
+        <y>53.9094</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>61.6352</x>
-        <y>57.6526</y>
+        <x>61.64</x>
+        <y>57.6527</y>
       </point>
       <point>
-        <x>61.6298</x>
+        <x>61.63</x>
         <y>54.0693</y>
       </point>
     </rightBound>
-    <successor ref="1385"/>
-    <successor ref="1426"/>
-    <adjacentLeft ref="1409" drivingDir="same"/>
+    <successor ref="120"/>
+    <successor ref="163"/>
+    <adjacentLeft ref="145" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1382">
+  <lanelet id="117">
     <leftBound>
       <point>
-        <x>70.6236</x>
-        <y>55.3543</y>
+        <x>70.62</x>
+        <y>55.3544</y>
       </point>
       <point>
-        <x>70.6129</x>
-        <y>56.1030</y>
-      </point>
-      <point>
-        <x>70.6022</x>
-        <y>56.8518</y>
-      </point>
-      <point>
-        <x>70.5915</x>
-        <y>57.6006</y>
+        <x>70.59</x>
+        <y>57.6007</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>75.5893</x>
+        <x>75.59</x>
         <y>55.0054</y>
       </point>
       <point>
-        <x>75.5355</x>
-        <y>56.1532</y>
-      </point>
-      <point>
-        <x>75.5355</x>
-        <y>56.1532</y>
-      </point>
-      <point>
-        <x>75.4818</x>
+        <x>75.48</x>
         <y>57.3011</y>
       </point>
     </rightBound>
-    <predecessor ref="1380"/>
-    <predecessor ref="1412"/>
-    <adjacentRight ref="1384" drivingDir="same"/>
+    <predecessor ref="115"/>
+    <predecessor ref="148"/>
+    <adjacentRight ref="119" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1397">
+  <lanelet id="132">
     <leftBound>
       <point>
-        <x>83.1004</x>
+        <x>83.1</x>
         <y>-2.5061</y>
       </point>
       <point>
-        <x>83.0541</x>
-        <y>-1.5268</y>
+        <x>83.05</x>
+        <y>-1.5269</y>
       </point>
       <point>
-        <x>83.4269</x>
+        <x>83.43</x>
         <y>2.9302</y>
       </point>
       <point>
-        <x>84.0246</x>
+        <x>84.02</x>
         <y>4.8056</y>
       </point>
       <point>
-        <x>84.6223</x>
+        <x>84.62</x>
         <y>6.681</y>
       </point>
       <point>
-        <x>86.4352</x>
-        <y>9.0311</y>
+        <x>86.44</x>
+        <y>9.0312</y>
       </point>
       <point>
-        <x>89.0311</x>
+        <x>89.03</x>
         <y>11.0872</y>
       </point>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>91.5353</x>
-        <y>-2.0945</y>
+        <x>91.54</x>
+        <y>-2.0946</y>
       </point>
       <point>
-        <x>91.5758</x>
-        <y>-1.6567</y>
+        <x>91.58</x>
+        <y>-1.6568</y>
       </point>
       <point>
-        <x>91.7265</x>
+        <x>91.73</x>
         <y>-1.057</y>
       </point>
       <point>
-        <x>92.1244</x>
+        <x>92.12</x>
         <y>-0.0355</y>
       </point>
       <point>
-        <x>92.6418</x>
+        <x>92.64</x>
         <y>0.9115</y>
       </point>
       <point>
-        <x>93.5208</x>
+        <x>93.52</x>
         <y>2.0864</y>
       </point>
       <point>
-        <x>94.2057</x>
-        <y>2.7834</y>
+        <x>94.21</x>
+        <y>2.7835</y>
       </point>
       <point>
-        <x>94.3076</x>
+        <x>94.31</x>
         <y>2.8168</y>
       </point>
     </rightBound>
-    <predecessor ref="1394"/>
-    <successor ref="1422"/>
+    <predecessor ref="129"/>
+    <successor ref="158"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1393">
+  <lanelet id="128">
     <leftBound>
       <point>
-        <x>65.0589</x>
+        <x>65.06</x>
         <y>45.0989</y>
       </point>
       <point>
-        <x>65.1763</x>
-        <y>42.6115</y>
+        <x>65.25</x>
+        <y>40.9723</y>
       </point>
       <point>
-        <x>65.2598</x>
-        <y>40.8449</y>
+        <x>65.47</x>
+        <y>36.4501</y>
       </point>
       <point>
-        <x>65.3432</x>
-        <y>39.0782</y>
+        <x>65.54</x>
+        <y>34.4296</y>
       </point>
       <point>
-        <x>65.4552</x>
-        <y>36.5907</y>
+        <x>65.54</x>
+        <y>33.0184</y>
       </point>
       <point>
-        <x>65.5236</x>
-        <y>34.1016</y>
-      </point>
-      <point>
-        <x>65.5833</x>
-        <y>31.6122</y>
-      </point>
-      <point>
-        <x>65.643</x>
+        <x>65.64</x>
         <y>29.1229</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>60.6084</x>
-        <y>45.5403</y>
+        <x>60.61</x>
+        <y>45.5404</y>
       </point>
       <point>
-        <x>60.5558</x>
-        <y>45.2885</y>
+        <x>60.87</x>
+        <y>44.3639</y>
       </point>
       <point>
-        <x>60.8668</x>
-        <y>44.3638</y>
+        <x>61.16</x>
+        <y>43.0075</y>
       </point>
       <point>
-        <x>61.1589</x>
-        <y>43.0074</y>
-      </point>
-      <point>
-        <x>61.5355</x>
+        <x>61.54</x>
         <y>38.2361</y>
       </point>
       <point>
-        <x>61.6329</x>
-        <y>35.1323</y>
+        <x>61.63</x>
+        <y>35.1324</y>
       </point>
       <point>
-        <x>60.9397</x>
-        <y>29.5155</y>
-      </point>
-      <point>
-        <x>60.9416</x>
+        <x>60.94</x>
         <y>29.2686</y>
       </point>
     </rightBound>
-    <predecessor ref="1427"/>
-    <successor ref="1414"/>
-    <adjacentLeft ref="1391" drivingDir="same"/>
+    <predecessor ref="164"/>
+    <successor ref="150"/>
+    <adjacentLeft ref="126" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1414">
+  <lanelet id="150">
     <leftBound>
       <point>
-        <x>65.643</x>
+        <x>65.64</x>
         <y>29.1229</y>
       </point>
       <point>
-        <x>65.6844</x>
-        <y>27.6565</y>
+        <x>65.69</x>
+        <y>25.8341</y>
       </point>
       <point>
-        <x>65.7259</x>
-        <y>26.1901</y>
+        <x>65.84</x>
+        <y>22.1825</y>
       </point>
       <point>
-        <x>65.7674</x>
-        <y>24.7237</y>
-      </point>
-      <point>
-        <x>65.8089</x>
-        <y>23.2574</y>
-      </point>
-      <point>
-        <x>65.849</x>
-        <y>21.791</y>
+        <x>65.85</x>
+        <y>21.7911</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>60.9416</x>
+        <x>60.94</x>
         <y>29.2686</y>
       </point>
       <point>
-        <x>60.9228</x>
-        <y>28.9672</y>
-      </point>
-      <point>
-        <x>60.3179</x>
+        <x>60.32</x>
         <y>27.0459</y>
       </point>
       <point>
-        <x>59.2558</x>
+        <x>59.26</x>
         <y>24.4264</y>
       </point>
       <point>
-        <x>57.6038</x>
-        <y>22.3365</y>
-      </point>
-      <point>
-        <x>57.6222</x>
+        <x>57.62</x>
         <y>22.1391</y>
       </point>
     </rightBound>
-    <predecessor ref="1393"/>
-    <successor ref="1413"/>
-    <successor ref="1415"/>
-    <adjacentLeft ref="1392" drivingDir="same"/>
+    <predecessor ref="128"/>
+    <successor ref="149"/>
+    <successor ref="159"/>
+    <adjacentLeft ref="127" drivingDir="same"/>
+    <stopLine>
+      <point>
+        <x>57.62</x>
+        <y>22.1391</y>
+      </point>
+      <point>
+        <x>65.85</x>
+        <y>21.7911</y>
+      </point>
+      <lineMarking>broad_solid</lineMarking>
+    </stopLine>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1418">
+  <lanelet id="153">
     <leftBound>
       <point>
-        <x>0.0858</x>
+        <x>0.09</x>
         <y>13.6564</y>
       </point>
       <point>
-        <x>6.5157</x>
-        <y>11.9328</y>
+        <x>8.05</x>
+        <y>11.5222</y>
       </point>
       <point>
-        <x>13.0597</x>
-        <y>10.7522</y>
+        <x>14.5</x>
+        <y>10.5304</y>
       </point>
       <point>
-        <x>19.6830</x>
-        <y>10.1140</y>
+        <x>21.34</x>
+        <y>9.9786</y>
       </point>
       <point>
-        <x>26.3186</x>
-        <y>9.5806</y>
+        <x>27.78</x>
+        <y>9.463</y>
       </point>
       <point>
-        <x>32.9668</x>
-        <y>9.2607</y>
+        <x>35.29</x>
+        <y>9.1572</y>
       </point>
       <point>
-        <x>39.6187</x>
-        <y>9.0012</y>
+        <x>42.31</x>
+        <y>8.8964</y>
       </point>
       <point>
-        <x>46.2703</x>
-        <y>8.7341</y>
+        <x>49.88</x>
+        <y>8.5863</y>
       </point>
       <point>
-        <x>52.9238</x>
-        <y>8.5332</y>
+        <x>52.92</x>
+        <y>8.5333</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>-0.7532</x>
+        <x>-0.75</x>
         <y>9.2779</y>
       </point>
       <point>
-        <x>7.9516</x>
-        <y>6.6036</y>
+        <x>7.95</x>
+        <y>6.6037</y>
       </point>
       <point>
-        <x>27.4438</x>
-        <y>4.9298</y>
+        <x>27.44</x>
+        <y>4.9299</y>
       </point>
       <point>
-        <x>35.1714</x>
-        <y>4.6432</y>
+        <x>35.17</x>
+        <y>4.6433</y>
       </point>
       <point>
-        <x>45.001</x>
-        <y>4.2923</y>
+        <x>45.0</x>
+        <y>4.2924</y>
       </point>
       <point>
-        <x>47.6366</x>
-        <y>3.7418</y>
+        <x>47.64</x>
+        <y>3.7419</y>
       </point>
       <point>
-        <x>50.4579</x>
-        <y>2.8</y>
+        <x>50.46</x>
+        <y>2.8001</y>
       </point>
       <point>
-        <x>52.6472</x>
-        <y>1.5367</y>
+        <x>52.65</x>
+        <y>1.5368</y>
       </point>
       <point>
-        <x>52.8276</x>
-        <y>1.4371</y>
+        <x>52.83</x>
+        <y>1.4372</y>
       </point>
     </rightBound>
-    <successor ref="1377"/>
-    <adjacentLeft ref="1417" drivingDir="same"/>
+    <successor ref="112"/>
+    <adjacentLeft ref="152" drivingDir="same"/>
+    <stopLine>
+      <point>
+        <x>52.83</x>
+        <y>1.4372</y>
+      </point>
+      <point>
+        <x>52.92</x>
+        <y>8.5333</y>
+      </point>
+      <lineMarking>broad_solid</lineMarking>
+    </stopLine>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1420">
+  <lanelet id="156">
     <leftBound>
       <point>
-        <x>79.463</x>
+        <x>79.46</x>
         <y>21.7668</y>
       </point>
       <point>
-        <x>79.2523</x>
-        <y>23.2113</y>
+        <x>79.18</x>
+        <y>23.903</y>
       </point>
       <point>
-        <x>79.2218</x>
-        <y>23.4204</y>
+        <x>78.9</x>
+        <y>25.821</y>
       </point>
       <point>
-        <x>79.1913</x>
-        <y>23.6294</y>
+        <x>78.38</x>
+        <y>29.1806</y>
       </point>
       <point>
-        <x>78.9807</x>
-        <y>25.0740</y>
-      </point>
-      <point>
-        <x>78.7701</x>
-        <y>26.5186</y>
-      </point>
-      <point>
-        <x>78.5595</x>
-        <y>27.9632</y>
-      </point>
-      <point>
-        <x>78.3917</x>
-        <y>29.41</y>
+        <x>78.39</x>
+        <y>29.4101</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>87.451</x>
-        <y>22.677</y>
+        <x>87.45</x>
+        <y>22.6771</y>
       </point>
       <point>
-        <x>87.3548</x>
+        <x>87.35</x>
         <y>23.3296</y>
       </point>
       <point>
-        <x>86.6738</x>
-        <y>24.1857</y>
+        <x>86.67</x>
+        <y>24.1858</y>
       </point>
       <point>
-        <x>86.0943</x>
-        <y>25.1706</y>
+        <x>84.6</x>
+        <y>27.9476</y>
       </point>
       <point>
-        <x>84.5961</x>
-        <y>27.9475</y>
-      </point>
-      <point>
-        <x>84.4512</x>
-        <y>28.2509</y>
-      </point>
-      <point>
-        <x>84.3965</x>
-        <y>28.4021</y>
-      </point>
-      <point>
-        <x>84.3756</x>
-        <y>28.4523</y>
+        <x>84.38</x>
+        <y>28.4524</y>
       </point>
     </rightBound>
-    <predecessor ref="1371"/>
-    <successor ref="1400"/>
-    <adjacentLeft ref="1428" drivingDir="same"/>
-    <adjacentRight ref="1379" drivingDir="opposite"/>
+    <predecessor ref="106"/>
+    <successor ref="135"/>
+    <adjacentLeft ref="165" drivingDir="same"/>
+    <adjacentRight ref="114" drivingDir="opposite"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1390">
+  <lanelet id="125">
     <leftBound>
       <point>
-        <x>73.1255</x>
+        <x>73.13</x>
         <y>29.4283</y>
       </point>
       <point>
-        <x>73.3010</x>
-        <y>27.9027</y>
+        <x>73.16</x>
+        <y>28.9952</y>
       </point>
       <point>
-        <x>73.4978</x>
-        <y>26.3794</y>
+        <x>73.61</x>
+        <y>25.4106</y>
       </point>
       <point>
-        <x>73.6947</x>
-        <y>24.8561</y>
-      </point>
-      <point>
-        <x>73.8915</x>
-        <y>23.3328</y>
-      </point>
-      <point>
-        <x>74.0884</x>
+        <x>74.09</x>
         <y>21.8095</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>69.6529</x>
+        <x>69.65</x>
         <y>29.1923</y>
       </point>
       <point>
-        <x>69.7216</x>
-        <y>27.7180</y>
+        <x>69.74</x>
+        <y>26.6807</y>
       </point>
       <point>
-        <x>69.7904</x>
-        <y>26.2437</y>
+        <x>69.88</x>
+        <y>24.0893</y>
       </point>
       <point>
-        <x>69.8592</x>
-        <y>24.7695</y>
-      </point>
-      <point>
-        <x>69.9280</x>
-        <y>23.2952</y>
-      </point>
-      <point>
-        <x>69.9968</x>
+        <x>70.0</x>
         <y>21.821</y>
       </point>
     </rightBound>
-    <predecessor ref="1388"/>
-    <successor ref="1424"/>
-    <adjacentRight ref="1392" drivingDir="same"/>
+    <predecessor ref="123"/>
+    <successor ref="161"/>
+    <adjacentRight ref="127" drivingDir="same"/>
+    <stopLine>
+      <point>
+        <x>70.0</x>
+        <y>21.821</y>
+      </point>
+      <point>
+        <x>74.09</x>
+        <y>21.8095</y>
+      </point>
+      <lineMarking>broad_solid</lineMarking>
+    </stopLine>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1427">
+  <lanelet id="164">
     <leftBound>
       <point>
-        <x>65.0466</x>
+        <x>65.05</x>
         <y>49.6576</y>
       </point>
       <point>
-        <x>65.0373</x>
-        <y>48.5829</y>
+        <x>65.04</x>
+        <y>48.583</y>
       </point>
       <point>
-        <x>65.0589</x>
+        <x>65.06</x>
         <y>45.0989</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>60.5854</x>
-        <y>49.641</y>
+        <x>60.59</x>
+        <y>49.6411</y>
       </point>
       <point>
-        <x>60.6073</x>
+        <x>60.61</x>
         <y>48.3871</y>
       </point>
       <point>
-        <x>60.6084</x>
-        <y>45.5403</y>
+        <x>60.61</x>
+        <y>45.5404</y>
       </point>
     </rightBound>
-    <predecessor ref="1426"/>
-    <successor ref="1393"/>
-    <adjacentLeft ref="1389" drivingDir="same"/>
+    <predecessor ref="163"/>
+    <successor ref="128"/>
+    <adjacentLeft ref="124" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1428">
+  <lanelet id="165">
     <leftBound>
       <point>
-        <x>75.7815</x>
+        <x>75.78</x>
         <y>21.3666</y>
       </point>
       <point>
-        <x>75.5511</x>
-        <y>23.0414</y>
+        <x>75.44</x>
+        <y>23.7556</y>
       </point>
       <point>
-        <x>75.4541</x>
-        <y>23.7468</y>
+        <x>75.13</x>
+        <y>26.0007</y>
       </point>
       <point>
-        <x>75.3541</x>
-        <y>24.4739</y>
+        <x>74.6</x>
+        <y>29.9617</y>
       </point>
       <point>
-        <x>75.2541</x>
-        <y>25.2011</y>
-      </point>
-      <point>
-        <x>75.0237</x>
-        <y>26.8760</y>
-      </point>
-      <point>
-        <x>74.7933</x>
-        <y>28.5509</y>
-      </point>
-      <point>
-        <x>74.5775</x>
-        <y>30.2274</y>
+        <x>74.58</x>
+        <y>30.2275</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>79.463</x>
+        <x>79.46</x>
         <y>21.7668</y>
       </point>
       <point>
-        <x>79.2523</x>
-        <y>23.2113</y>
+        <x>79.18</x>
+        <y>23.903</y>
       </point>
       <point>
-        <x>79.2218</x>
-        <y>23.4204</y>
+        <x>78.9</x>
+        <y>25.821</y>
       </point>
       <point>
-        <x>79.1913</x>
-        <y>23.6294</y>
+        <x>78.38</x>
+        <y>29.1806</y>
       </point>
       <point>
-        <x>78.9807</x>
-        <y>25.0740</y>
-      </point>
-      <point>
-        <x>78.7701</x>
-        <y>26.5186</y>
-      </point>
-      <point>
-        <x>78.5595</x>
-        <y>27.9632</y>
-      </point>
-      <point>
-        <x>78.3917</x>
-        <y>29.41</y>
+        <x>78.39</x>
+        <y>29.4101</y>
       </point>
     </rightBound>
-    <predecessor ref="1398"/>
-    <successor ref="1411"/>
-    <adjacentRight ref="1420" drivingDir="same"/>
+    <predecessor ref="133"/>
+    <successor ref="147"/>
+    <adjacentRight ref="156" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1384">
+  <lanelet id="119">
     <leftBound>
       <point>
-        <x>75.5893</x>
+        <x>75.59</x>
         <y>55.0054</y>
       </point>
       <point>
-        <x>75.5355</x>
-        <y>56.1532</y>
+        <x>75.52</x>
+        <y>56.5359</y>
       </point>
       <point>
-        <x>75.5355</x>
-        <y>56.1532</y>
+        <x>75.55</x>
+        <y>55.7707</y>
       </point>
       <point>
-        <x>75.4818</x>
+        <x>75.48</x>
         <y>57.3011</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>79.6591</x>
+        <x>79.66</x>
         <y>54.8258</y>
       </point>
       <point>
-        <x>79.6332</x>
-        <y>55.1676</y>
+        <x>79.63</x>
+        <y>55.1677</y>
       </point>
       <point>
-        <x>79.6041</x>
-        <y>56.2218</y>
+        <x>79.6</x>
+        <y>56.2219</y>
       </point>
       <point>
-        <x>79.5968</x>
+        <x>79.6</x>
         <y>57.1663</y>
       </point>
     </rightBound>
-    <predecessor ref="1401"/>
-    <predecessor ref="1383"/>
-    <adjacentLeft ref="1382" drivingDir="same"/>
+    <predecessor ref="118"/>
+    <predecessor ref="136"/>
+    <adjacentLeft ref="117" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1365">
+  <lanelet id="101">
     <leftBound>
       <point>
-        <x>162.2577</x>
+        <x>162.26</x>
         <y>27.3733</y>
       </point>
       <point>
-        <x>158.8838</x>
-        <y>25.6579</y>
+        <x>161.58</x>
+        <y>27.0091</y>
       </point>
       <point>
-        <x>155.4512</x>
-        <y>24.0732</y>
+        <x>156.57</x>
+        <y>24.4974</y>
       </point>
       <point>
-        <x>151.9122</x>
-        <y>22.7308</y>
+        <x>135.24</x>
+        <y>16.4079</y>
       </point>
       <point>
-        <x>148.3731</x>
-        <y>21.3884</y>
+        <x>132.34</x>
+        <y>15.6194</y>
       </point>
       <point>
-        <x>144.8341</x>
-        <y>20.0461</y>
+        <x>129.52</x>
+        <y>14.9359</y>
       </point>
       <point>
-        <x>141.2951</x>
-        <y>18.7037</y>
+        <x>126.22</x>
+        <y>14.2123</y>
       </point>
       <point>
-        <x>137.7561</x>
-        <y>17.3613</y>
+        <x>122.67</x>
+        <y>13.6337</y>
       </point>
       <point>
-        <x>134.1840</x>
-        <y>16.1207</y>
+        <x>119.48</x>
+        <y>13.2118</y>
       </point>
       <point>
-        <x>130.5184</x>
-        <y>15.1786</y>
+        <x>114.26</x>
+        <y>12.7421</y>
       </point>
       <point>
-        <x>126.8264</x>
-        <y>14.3454</y>
+        <x>108.19</x>
+        <y>12.5735</y>
       </point>
       <point>
-        <x>123.0969</x>
-        <y>13.7036</y>
+        <x>105.42</x>
+        <y>12.491</y>
       </point>
       <point>
-        <x>119.3459</x>
-        <y>13.1996</y>
+        <x>102.91</x>
+        <y>12.4503</y>
       </point>
       <point>
-        <x>115.5761</x>
-        <y>12.8601</y>
+        <x>101.95</x>
+        <y>12.4398</y>
       </point>
       <point>
-        <x>111.7973</x>
-        <y>12.6735</y>
+        <x>100.81</x>
+        <y>12.3885</y>
       </point>
       <point>
-        <x>108.0136</x>
-        <y>12.5693</y>
+        <x>99.65</x>
+        <y>12.3757</y>
       </point>
       <point>
-        <x>104.2296</x>
-        <y>12.4811</y>
+        <x>98.32</x>
+        <y>12.3373</y>
       </point>
       <point>
-        <x>100.4462</x>
-        <y>12.3721</y>
+        <x>95.85</x>
+        <y>12.2475</y>
       </point>
       <point>
-        <x>96.6630</x>
-        <y>12.2520</y>
+        <x>93.23</x>
+        <y>12.1431</y>
       </point>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>161.8975</x>
-        <y>31.0962</y>
+        <x>161.9</x>
+        <y>31.0963</y>
       </point>
       <point>
-        <x>158.4192</x>
-        <y>29.3486</y>
+        <x>161.23</x>
+        <y>30.7613</y>
       </point>
       <point>
-        <x>154.9052</x>
-        <y>27.6760</y>
+        <x>156.75</x>
+        <y>28.5131</y>
       </point>
       <point>
-        <x>151.3588</x>
-        <y>26.0712</y>
+        <x>143.0</x>
+        <y>22.2884</y>
       </point>
       <point>
-        <x>147.8124</x>
-        <y>24.4664</y>
+        <x>135.43</x>
+        <y>19.6605</y>
       </point>
       <point>
-        <x>144.2660</x>
-        <y>22.8615</y>
+        <x>127.58</x>
+        <y>17.657</y>
       </point>
       <point>
-        <x>140.6354</x>
-        <y>21.4680</y>
+        <x>123.58</x>
+        <y>16.9479</y>
       </point>
       <point>
-        <x>136.9580</x>
-        <y>20.1918</y>
+        <x>114.92</x>
+        <y>15.9792</y>
       </point>
       <point>
-        <x>133.2256</x>
-        <y>19.0986</y>
+        <x>111.31</x>
+        <y>15.8264</y>
       </point>
       <point>
-        <x>129.4539</x>
-        <y>18.1359</y>
+        <x>107.28</x>
+        <y>15.732</y>
       </point>
       <point>
-        <x>125.6515</x>
-        <y>17.3155</y>
+        <x>105.11</x>
+        <y>15.7496</y>
       </point>
       <point>
-        <x>121.8023</x>
-        <y>16.7493</y>
+        <x>102.46</x>
+        <y>15.7477</y>
       </point>
       <point>
-        <x>117.9339</x>
-        <y>16.3166</y>
+        <x>100.93</x>
+        <y>15.9549</y>
       </point>
       <point>
-        <x>114.0605</x>
-        <y>15.9514</y>
+        <x>98.79</x>
+        <y>16.2005</y>
       </point>
       <point>
-        <x>110.1700</x>
-        <y>15.8255</y>
+        <x>97.05</x>
+        <y>16.6221</y>
       </point>
       <point>
-        <x>106.2789</x>
-        <y>15.7351</y>
+        <x>95.06</x>
+        <y>17.1307</y>
       </point>
       <point>
-        <x>102.3870</x>
-        <y>15.7570</y>
+        <x>94.21</x>
+        <y>17.5459</y>
       </point>
       <point>
-        <x>98.5295</x>
-        <y>16.2648</y>
+        <x>93.41</x>
+        <y>18.0078</y>
       </point>
       <point>
-        <x>94.7805</x>
-        <y>17.2792</y>
+        <x>91.51</x>
+        <y>19.0308</y>
       </point>
       <point>
-        <x>91.3296</x>
-        <y>18.9999</y>
+        <x>91.33</x>
+        <y>19.0</y>
       </point>
     </rightBound>
-    <successor ref="1368"/>
-    <successor ref="1378"/>
-    <successor ref="1363"/>
-    <successor ref="1364"/>
-    <adjacentLeft ref="1422" drivingDir="opposite"/>
+    <successor ref="113"/>
+    <successor ref="154"/>
+    <successor ref="103"/>
+    <successor ref="100"/>
+    <adjacentLeft ref="158" drivingDir="opposite"/>
+    <stopLine>
+      <point>
+        <x>91.33</x>
+        <y>19.0</y>
+      </point>
+      <point>
+        <x>92.89</x>
+        <y>12.0753</y>
+      </point>
+      <lineMarking>broad_solid</lineMarking>
+    </stopLine>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1401">
+  <lanelet id="136">
     <leftBound>
       <point>
-        <x>75.8011</x>
+        <x>75.8</x>
         <y>49.4898</y>
       </point>
       <point>
-        <x>75.5893</x>
+        <x>75.59</x>
         <y>55.0054</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>80.1401</x>
-        <y>49.7254</y>
+        <x>80.14</x>
+        <y>49.7255</y>
       </point>
       <point>
-        <x>79.6591</x>
+        <x>79.66</x>
         <y>54.8258</y>
       </point>
     </rightBound>
-    <predecessor ref="1399"/>
-    <successor ref="1384"/>
-    <adjacentLeft ref="1412" drivingDir="same"/>
+    <predecessor ref="134"/>
+    <successor ref="119"/>
+    <adjacentLeft ref="148" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1392">
+  <lanelet id="127">
     <leftBound>
       <point>
-        <x>69.6529</x>
+        <x>69.65</x>
         <y>29.1923</y>
       </point>
       <point>
-        <x>69.7216</x>
-        <y>27.7180</y>
+        <x>69.74</x>
+        <y>26.6807</y>
       </point>
       <point>
-        <x>69.7904</x>
-        <y>26.2437</y>
+        <x>69.88</x>
+        <y>24.0893</y>
       </point>
       <point>
-        <x>69.8592</x>
-        <y>24.7695</y>
-      </point>
-      <point>
-        <x>69.9280</x>
-        <y>23.2952</y>
-      </point>
-      <point>
-        <x>69.9968</x>
+        <x>70.0</x>
         <y>21.821</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.643</x>
+        <x>65.64</x>
         <y>29.1229</y>
       </point>
       <point>
-        <x>65.6844</x>
-        <y>27.6565</y>
+        <x>65.69</x>
+        <y>25.8341</y>
       </point>
       <point>
-        <x>65.7259</x>
-        <y>26.1901</y>
+        <x>65.84</x>
+        <y>22.1825</y>
       </point>
       <point>
-        <x>65.7674</x>
-        <y>24.7237</y>
-      </point>
-      <point>
-        <x>65.8089</x>
-        <y>23.2574</y>
-      </point>
-      <point>
-        <x>65.849</x>
-        <y>21.791</y>
+        <x>65.85</x>
+        <y>21.7911</y>
       </point>
     </rightBound>
-    <predecessor ref="1391"/>
-    <successor ref="1425"/>
-    <adjacentLeft ref="1390" drivingDir="same"/>
-    <adjacentRight ref="1414" drivingDir="same"/>
+    <predecessor ref="126"/>
+    <successor ref="162"/>
+    <adjacentLeft ref="125" drivingDir="same"/>
+    <adjacentRight ref="150" drivingDir="same"/>
+    <stopLine>
+      <point>
+        <x>65.85</x>
+        <y>21.7911</y>
+      </point>
+      <point>
+        <x>70.0</x>
+        <y>21.821</y>
+      </point>
+      <lineMarking>broad_solid</lineMarking>
+    </stopLine>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1400">
+  <lanelet id="135">
     <leftBound>
       <point>
-        <x>78.3917</x>
-        <y>29.41</y>
+        <x>78.39</x>
+        <y>29.4101</y>
       </point>
       <point>
-        <x>78.3636</x>
-        <y>29.7478</y>
+        <x>78.36</x>
+        <y>29.7479</y>
       </point>
       <point>
-        <x>77.3032</x>
-        <y>38.0471</y>
+        <x>77.3</x>
+        <y>38.0472</y>
       </point>
       <point>
-        <x>76.3428</x>
+        <x>76.34</x>
         <y>45.4525</y>
       </point>
       <point>
-        <x>76.3377</x>
-        <y>45.6281</y>
+        <x>76.34</x>
+        <y>45.6282</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>84.3756</x>
-        <y>28.4523</y>
+        <x>84.38</x>
+        <y>28.4524</y>
       </point>
       <point>
-        <x>84.3326</x>
-        <y>28.5923</y>
+        <x>84.33</x>
+        <y>28.5924</y>
       </point>
       <point>
-        <x>81.7028</x>
-        <y>39.6201</y>
+        <x>81.7</x>
+        <y>39.6202</y>
       </point>
       <point>
-        <x>81.1779</x>
-        <y>44.1569</y>
+        <x>81.18</x>
+        <y>44.157</y>
       </point>
       <point>
-        <x>81.0139</x>
-        <y>45.872</y>
+        <x>81.01</x>
+        <y>45.8721</y>
       </point>
     </rightBound>
-    <predecessor ref="1379"/>
-    <predecessor ref="1420"/>
-    <successor ref="1399"/>
-    <adjacentLeft ref="1411" drivingDir="same"/>
+    <predecessor ref="156"/>
+    <predecessor ref="114"/>
+    <successor ref="134"/>
+    <adjacentLeft ref="147" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1411">
+  <lanelet id="147">
     <leftBound>
       <point>
-        <x>74.5775</x>
-        <y>30.2274</y>
+        <x>74.58</x>
+        <y>30.2275</y>
       </point>
       <point>
-        <x>74.5302</x>
-        <y>30.6241</y>
+        <x>74.53</x>
+        <y>30.6242</y>
       </point>
       <point>
-        <x>73.0439</x>
+        <x>73.04</x>
         <y>37.9267</y>
       </point>
       <point>
-        <x>71.5576</x>
-        <y>45.2292</y>
+        <x>71.56</x>
+        <y>45.2293</y>
       </point>
       <point>
-        <x>71.5547</x>
+        <x>71.55</x>
         <y>45.4195</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>78.3917</x>
-        <y>29.41</y>
+        <x>78.39</x>
+        <y>29.4101</y>
       </point>
       <point>
-        <x>78.3636</x>
-        <y>29.7478</y>
+        <x>78.36</x>
+        <y>29.7479</y>
       </point>
       <point>
-        <x>77.3032</x>
-        <y>38.0471</y>
+        <x>77.3</x>
+        <y>38.0472</y>
       </point>
       <point>
-        <x>76.3428</x>
+        <x>76.34</x>
         <y>45.4525</y>
       </point>
       <point>
-        <x>76.3377</x>
-        <y>45.6281</y>
+        <x>76.34</x>
+        <y>45.6282</y>
       </point>
     </rightBound>
-    <predecessor ref="1428"/>
-    <successor ref="1402"/>
-    <adjacentRight ref="1400" drivingDir="same"/>
+    <predecessor ref="165"/>
+    <successor ref="137"/>
+    <adjacentRight ref="135" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1412">
+  <lanelet id="148">
     <leftBound>
       <point>
-        <x>70.8968</x>
+        <x>70.9</x>
         <y>49.9556</y>
       </point>
       <point>
-        <x>70.6236</x>
-        <y>55.3543</y>
+        <x>70.62</x>
+        <y>55.3544</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>75.8011</x>
+        <x>75.8</x>
         <y>49.4898</y>
       </point>
       <point>
-        <x>75.5893</x>
+        <x>75.59</x>
         <y>55.0054</y>
       </point>
     </rightBound>
-    <predecessor ref="1402"/>
-    <successor ref="1382"/>
-    <adjacentRight ref="1401" drivingDir="same"/>
+    <predecessor ref="137"/>
+    <successor ref="117"/>
+    <adjacentRight ref="136" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1426">
+  <lanelet id="163">
     <leftBound>
       <point>
-        <x>65.1824</x>
-        <y>53.9093</y>
+        <x>65.18</x>
+        <y>53.9094</y>
       </point>
       <point>
-        <x>65.1433</x>
-        <y>53.3065</y>
+        <x>65.14</x>
+        <y>53.3066</y>
       </point>
       <point>
-        <x>64.9934</x>
+        <x>64.99</x>
         <y>50.3539</y>
       </point>
       <point>
-        <x>65.0427</x>
+        <x>65.04</x>
         <y>49.9223</y>
       </point>
       <point>
-        <x>65.0466</x>
+        <x>65.05</x>
         <y>49.6576</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>61.6298</x>
+        <x>61.63</x>
         <y>54.0693</y>
       </point>
       <point>
-        <x>61.624</x>
+        <x>61.62</x>
         <y>53.5432</y>
       </point>
       <point>
-        <x>61.1015</x>
-        <y>51.7991</y>
+        <x>61.1</x>
+        <y>51.7992</y>
       </point>
       <point>
-        <x>60.5789</x>
+        <x>60.58</x>
         <y>50.0551</y>
       </point>
       <point>
-        <x>60.5854</x>
-        <y>49.641</y>
+        <x>60.59</x>
+        <y>49.6411</y>
       </point>
     </rightBound>
-    <predecessor ref="1386"/>
-    <successor ref="1427"/>
-    <adjacentLeft ref="1410" drivingDir="same"/>
+    <predecessor ref="121"/>
+    <successor ref="164"/>
+    <adjacentLeft ref="146" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1422">
+  <lanelet id="158">
     <leftBound>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
       <point>
-        <x>96.6630</x>
-        <y>12.2520</y>
+        <x>93.23</x>
+        <y>12.1431</y>
       </point>
       <point>
-        <x>100.4462</x>
-        <y>12.3721</y>
+        <x>95.85</x>
+        <y>12.2475</y>
       </point>
       <point>
-        <x>104.2296</x>
-        <y>12.4811</y>
+        <x>98.32</x>
+        <y>12.3373</y>
       </point>
       <point>
-        <x>108.0136</x>
-        <y>12.5693</y>
+        <x>99.65</x>
+        <y>12.3757</y>
       </point>
       <point>
-        <x>111.7973</x>
-        <y>12.6735</y>
+        <x>100.81</x>
+        <y>12.3885</y>
       </point>
       <point>
-        <x>115.5761</x>
-        <y>12.8601</y>
+        <x>101.95</x>
+        <y>12.4398</y>
       </point>
       <point>
-        <x>119.3459</x>
-        <y>13.1996</y>
+        <x>102.91</x>
+        <y>12.4503</y>
       </point>
       <point>
-        <x>123.0969</x>
-        <y>13.7036</y>
+        <x>105.42</x>
+        <y>12.491</y>
       </point>
       <point>
-        <x>126.8264</x>
-        <y>14.3454</y>
+        <x>108.19</x>
+        <y>12.5735</y>
       </point>
       <point>
-        <x>130.5184</x>
-        <y>15.1786</y>
+        <x>114.26</x>
+        <y>12.7421</y>
       </point>
       <point>
-        <x>134.1840</x>
-        <y>16.1207</y>
+        <x>119.48</x>
+        <y>13.2118</y>
       </point>
       <point>
-        <x>137.7561</x>
-        <y>17.3613</y>
+        <x>122.67</x>
+        <y>13.6337</y>
       </point>
       <point>
-        <x>141.2951</x>
-        <y>18.7037</y>
+        <x>126.22</x>
+        <y>14.2123</y>
       </point>
       <point>
-        <x>144.8341</x>
-        <y>20.0461</y>
+        <x>129.52</x>
+        <y>14.9359</y>
       </point>
       <point>
-        <x>148.3731</x>
-        <y>21.3884</y>
+        <x>132.34</x>
+        <y>15.6194</y>
       </point>
       <point>
-        <x>151.9122</x>
-        <y>22.7308</y>
+        <x>135.24</x>
+        <y>16.4079</y>
       </point>
       <point>
-        <x>155.4512</x>
-        <y>24.0732</y>
+        <x>156.57</x>
+        <y>24.4974</y>
       </point>
       <point>
-        <x>158.8838</x>
-        <y>25.6579</y>
+        <x>161.58</x>
+        <y>27.0091</y>
       </point>
       <point>
-        <x>162.2577</x>
+        <x>162.26</x>
         <y>27.3733</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>94.3076</x>
+        <x>94.31</x>
         <y>2.8168</y>
       </point>
       <point>
@@ -3629,758 +3387,735 @@
         <y>2.9793</y>
       </point>
       <point>
-        <x>94.7031</x>
+        <x>94.7</x>
         <y>3.1469</y>
       </point>
       <point>
-        <x>95.2929</x>
+        <x>95.29</x>
         <y>3.5974</y>
       </point>
       <point>
-        <x>96.6509</x>
+        <x>96.65</x>
         <y>4.3732</y>
       </point>
       <point>
-        <x>98.1557</x>
-        <y>4.7917</y>
+        <x>98.16</x>
+        <y>4.7918</y>
       </point>
       <point>
-        <x>100.0737</x>
+        <x>100.07</x>
         <y>5.0498</y>
       </point>
       <point>
-        <x>103.1519</x>
-        <y>5.0382</y>
+        <x>103.15</x>
+        <y>5.0383</y>
       </point>
       <point>
-        <x>107.4609</x>
-        <y>5.1104</y>
+        <x>107.46</x>
+        <y>5.1105</y>
       </point>
       <point>
-        <x>111.3761</x>
+        <x>111.38</x>
         <y>5.3212</y>
       </point>
       <point>
-        <x>114.1472</x>
+        <x>114.15</x>
         <y>5.6225</y>
       </point>
       <point>
-        <x>118.5858</x>
-        <y>6.0891</y>
+        <x>118.59</x>
+        <y>6.0892</y>
       </point>
       <point>
-        <x>123.0508</x>
-        <y>6.8602</y>
+        <x>123.05</x>
+        <y>6.8603</y>
       </point>
       <point>
-        <x>127.4719</x>
+        <x>127.47</x>
         <y>7.8389</y>
       </point>
       <point>
-        <x>131.8037</x>
+        <x>131.8</x>
         <y>8.8766</y>
       </point>
       <point>
-        <x>135.1968</x>
-        <y>9.8788</y>
+        <x>135.2</x>
+        <y>9.8789</y>
       </point>
       <point>
-        <x>137.617</x>
-        <y>10.8425</y>
+        <x>137.62</x>
+        <y>10.8426</y>
       </point>
       <point>
-        <x>140.2835</x>
-        <y>11.6704</y>
+        <x>140.28</x>
+        <y>11.6705</y>
       </point>
       <point>
-        <x>161.9833</x>
-        <y>20.6619</y>
+        <x>161.98</x>
+        <y>20.662</y>
       </point>
       <point>
-        <x>162.6445</x>
+        <x>162.64</x>
         <y>20.9008</y>
       </point>
     </rightBound>
-    <predecessor ref="1419"/>
-    <predecessor ref="1397"/>
-    <predecessor ref="1421"/>
-    <predecessor ref="1423"/>
-    <adjacentLeft ref="1365" drivingDir="opposite"/>
+    <predecessor ref="160"/>
+    <predecessor ref="157"/>
+    <predecessor ref="155"/>
+    <predecessor ref="132"/>
+    <adjacentLeft ref="101" drivingDir="opposite"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1389">
+  <lanelet id="124">
     <leftBound>
       <point>
-        <x>69.2096</x>
-        <y>49.7622</y>
+        <x>69.21</x>
+        <y>49.7623</y>
       </point>
       <point>
-        <x>69.2345</x>
-        <y>47.4952</y>
+        <x>69.23</x>
+        <y>47.4953</y>
       </point>
       <point>
-        <x>69.2594</x>
-        <y>45.2282</y>
+        <x>69.26</x>
+        <y>45.2283</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.0466</x>
+        <x>65.05</x>
         <y>49.6576</y>
       </point>
       <point>
-        <x>65.0373</x>
-        <y>48.5829</y>
+        <x>65.04</x>
+        <y>48.583</y>
       </point>
       <point>
-        <x>65.0589</x>
+        <x>65.06</x>
         <y>45.0989</y>
       </point>
     </rightBound>
-    <predecessor ref="1410"/>
-    <successor ref="1388"/>
-    <successor ref="1391"/>
-    <adjacentRight ref="1427" drivingDir="same"/>
+    <predecessor ref="146"/>
+    <successor ref="126"/>
+    <successor ref="123"/>
+    <adjacentRight ref="164" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1424">
+  <lanelet id="161">
     <leftBound>
       <point>
-        <x>74.0884</x>
+        <x>74.09</x>
         <y>21.8095</y>
       </point>
       <point>
-        <x>74.4437</x>
-        <y>19.0596</y>
+        <x>74.44</x>
+        <y>19.0597</y>
       </point>
       <point>
-        <x>74.5388</x>
+        <x>74.54</x>
         <y>18.2174</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>69.9968</x>
+        <x>70.0</x>
         <y>21.821</y>
       </point>
       <point>
-        <x>70.0773</x>
-        <y>20.0955</y>
+        <x>70.08</x>
+        <y>20.0956</y>
       </point>
       <point>
-        <x>70.1578</x>
-        <y>18.3701</y>
+        <x>70.16</x>
+        <y>18.3702</y>
       </point>
     </rightBound>
-    <predecessor ref="1390"/>
-    <successor ref="1423"/>
-    <adjacentRight ref="1425" drivingDir="same"/>
+    <predecessor ref="125"/>
+    <successor ref="160"/>
+    <adjacentRight ref="162" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1370">
+  <lanelet id="105">
     <leftBound>
       <point>
-        <x>52.9375</x>
+        <x>52.94</x>
         <y>11.7859</y>
       </point>
       <point>
-        <x>53.3829</x>
-        <y>11.7907</y>
-      </point>
-      <point>
-        <x>53.8283</x>
-        <y>11.7956</y>
-      </point>
-      <point>
-        <x>54.2738</x>
+        <x>54.27</x>
         <y>11.8005</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>52.9238</x>
-        <y>8.5332</y>
+        <x>52.92</x>
+        <y>8.5333</y>
       </point>
       <point>
-        <x>53.2925</x>
-        <y>8.5267</y>
-      </point>
-      <point>
-        <x>53.6613</x>
-        <y>8.5203</y>
-      </point>
-      <point>
-        <x>54.2514</x>
+        <x>54.25</x>
         <y>8.5101</y>
       </point>
     </rightBound>
-    <predecessor ref="1417"/>
-    <successor ref="1369"/>
-    <successor ref="1419"/>
-    <successor ref="1372"/>
-    <adjacentLeft ref="1375" drivingDir="opposite"/>
-    <adjacentRight ref="1377" drivingDir="same"/>
+    <predecessor ref="152"/>
+    <successor ref="107"/>
+    <successor ref="104"/>
+    <successor ref="155"/>
+    <adjacentLeft ref="110" drivingDir="opposite"/>
+    <adjacentRight ref="112" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1377">
+  <lanelet id="112">
     <leftBound>
       <point>
-        <x>52.9238</x>
-        <y>8.5332</y>
+        <x>52.92</x>
+        <y>8.5333</y>
       </point>
       <point>
-        <x>53.2925</x>
-        <y>8.5267</y>
-      </point>
-      <point>
-        <x>53.6613</x>
-        <y>8.5203</y>
-      </point>
-      <point>
-        <x>54.2514</x>
+        <x>54.25</x>
         <y>8.5101</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>52.8276</x>
-        <y>1.4371</y>
+        <x>52.83</x>
+        <y>1.4372</y>
       </point>
       <point>
-        <x>52.9509</x>
-        <y>1.3506</y>
-      </point>
-      <point>
-        <x>54.5944</x>
-        <y>-0.0833</y>
-      </point>
-      <point>
-        <x>54.7412</x>
-        <y>-0.1868</y>
+        <x>54.74</x>
+        <y>-0.1869</y>
       </point>
     </rightBound>
-    <predecessor ref="1418"/>
-    <successor ref="1376"/>
-    <successor ref="1421"/>
-    <adjacentLeft ref="1370" drivingDir="same"/>
+    <predecessor ref="153"/>
+    <successor ref="157"/>
+    <successor ref="111"/>
+    <adjacentLeft ref="105" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1415">
+  <lanelet id="159">
     <leftBound>
       <point>
-        <x>65.849</x>
-        <y>21.791</y>
+        <x>65.85</x>
+        <y>21.7911</y>
       </point>
       <point>
-        <x>65.8941</x>
-        <y>20.0729</y>
-      </point>
-      <point>
-        <x>65.9392</x>
-        <y>18.3548</y>
+        <x>65.94</x>
+        <y>18.3549</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>57.6222</x>
+        <x>57.62</x>
         <y>22.1391</y>
       </point>
       <point>
-        <x>57.6931</x>
-        <y>20.3246</y>
-      </point>
-      <point>
-        <x>57.764</x>
+        <x>57.76</x>
         <y>18.5102</y>
       </point>
     </rightBound>
-    <predecessor ref="1414"/>
-    <successor ref="1367"/>
-    <adjacentLeft ref="1425" drivingDir="same"/>
+    <predecessor ref="150"/>
+    <successor ref="140"/>
+    <adjacentLeft ref="162" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1408">
+  <lanelet id="144">
     <leftBound>
       <point>
-        <x>70.6525</x>
+        <x>70.65</x>
         <y>-7.1152</y>
       </point>
       <point>
-        <x>70.6876</x>
-        <y>-10.6742</y>
+        <x>70.63</x>
+        <y>-9.8162</y>
       </point>
       <point>
-        <x>70.7228</x>
-        <y>-14.2333</y>
+        <x>70.73</x>
+        <y>-12.8838</y>
       </point>
       <point>
-        <x>70.7951</x>
-        <y>-17.7918</y>
+        <x>70.81</x>
+        <y>-20.5299</y>
       </point>
       <point>
-        <x>70.8693</x>
-        <y>-21.3503</y>
+        <x>70.96</x>
+        <y>-27.8937</y>
       </point>
       <point>
-        <x>70.9435</x>
-        <y>-24.9088</y>
+        <x>70.99</x>
+        <y>-30.4082</y>
       </point>
       <point>
-        <x>71.0176</x>
-        <y>-28.4672</y>
-      </point>
-      <point>
-        <x>71.0918</x>
-        <y>-32.0257</y>
-      </point>
-      <point>
-        <x>71.1660</x>
-        <y>-35.5842</y>
-      </point>
-      <point>
-        <x>71.2402</x>
+        <x>71.24</x>
         <y>-39.1427</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>66.8529</x>
+        <x>66.85</x>
         <y>-7.2565</y>
       </point>
       <point>
-        <x>66.9394</x>
-        <y>-10.7736</y>
+        <x>67.0</x>
+        <y>-13.4116</y>
       </point>
       <point>
-        <x>67.0297</x>
-        <y>-14.2907</y>
+        <x>67.21</x>
+        <y>-20.6344</y>
       </point>
       <point>
-        <x>67.1313</x>
-        <y>-17.8074</y>
+        <x>67.44</x>
+        <y>-28.1251</y>
       </point>
       <point>
-        <x>67.2340</x>
-        <y>-21.3241</y>
+        <x>67.54</x>
+        <y>-30.4089</y>
       </point>
       <point>
-        <x>67.3406</x>
-        <y>-24.8407</y>
+        <x>67.57</x>
+        <y>-34.4897</y>
       </point>
       <point>
-        <x>67.4501</x>
-        <y>-28.3572</y>
-      </point>
-      <point>
-        <x>67.5511</x>
-        <y>-31.8735</y>
-      </point>
-      <point>
-        <x>67.5764</x>
-        <y>-35.3916</y>
-      </point>
-      <point>
-        <x>67.5827</x>
+        <x>67.58</x>
         <y>-38.9099</y>
       </point>
     </rightBound>
-    <predecessor ref="1406"/>
-    <adjacentRight ref="1405" drivingDir="same"/>
+    <predecessor ref="142"/>
+    <adjacentRight ref="141" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1405">
+  <lanelet id="141">
     <leftBound>
       <point>
-        <x>66.8529</x>
+        <x>66.85</x>
         <y>-7.2565</y>
       </point>
       <point>
-        <x>66.9394</x>
-        <y>-10.7736</y>
+        <x>67.0</x>
+        <y>-13.4116</y>
       </point>
       <point>
-        <x>67.0297</x>
-        <y>-14.2907</y>
+        <x>67.21</x>
+        <y>-20.6344</y>
       </point>
       <point>
-        <x>67.1313</x>
-        <y>-17.8074</y>
+        <x>67.44</x>
+        <y>-28.1251</y>
       </point>
       <point>
-        <x>67.2340</x>
-        <y>-21.3241</y>
+        <x>67.54</x>
+        <y>-30.4089</y>
       </point>
       <point>
-        <x>67.3406</x>
-        <y>-24.8407</y>
+        <x>67.57</x>
+        <y>-34.4897</y>
       </point>
       <point>
-        <x>67.4501</x>
-        <y>-28.3572</y>
-      </point>
-      <point>
-        <x>67.5511</x>
-        <y>-31.8735</y>
-      </point>
-      <point>
-        <x>67.5764</x>
-        <y>-35.3916</y>
-      </point>
-      <point>
-        <x>67.5827</x>
+        <x>67.58</x>
         <y>-38.9099</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>59.4792</x>
+        <x>59.48</x>
         <y>-7.3059</y>
       </point>
       <point>
-        <x>59.5539</x>
+        <x>59.55</x>
         <y>-7.5002</y>
       </point>
       <point>
-        <x>60.273</x>
+        <x>60.27</x>
         <y>-8.1988</y>
       </point>
       <point>
-        <x>61.2056</x>
+        <x>61.21</x>
         <y>-11.4095</y>
       </point>
       <point>
-        <x>61.7879</x>
-        <y>-14.9177</y>
-      </point>
-      <point>
-        <x>62.422</x>
-        <y>-18.5604</y>
-      </point>
-      <point>
-        <x>62.5936</x>
+        <x>62.59</x>
         <y>-20.3161</y>
       </point>
       <point>
-        <x>63.2529</x>
-        <y>-25.9781</y>
-      </point>
-      <point>
-        <x>63.7678</x>
+        <x>63.77</x>
         <y>-32.3746</y>
       </point>
       <point>
-        <x>63.6504</x>
+        <x>63.65</x>
         <y>-38.6932</y>
       </point>
     </rightBound>
-    <predecessor ref="1366"/>
-    <adjacentLeft ref="1408" drivingDir="same"/>
+    <predecessor ref="102"/>
+    <adjacentLeft ref="144" drivingDir="same"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1375">
+  <lanelet id="110">
     <leftBound>
       <point>
-        <x>54.2738</x>
+        <x>54.27</x>
         <y>11.8005</y>
       </point>
       <point>
-        <x>52.9375</x>
+        <x>52.94</x>
         <y>11.7859</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>53.9893</x>
-        <y>18.0708</y>
+        <x>53.99</x>
+        <y>18.0709</y>
       </point>
       <point>
-        <x>52.676</x>
+        <x>52.68</x>
         <y>18.167</y>
       </point>
     </rightBound>
-    <predecessor ref="1373"/>
-    <predecessor ref="1364"/>
-    <successor ref="1416"/>
-    <adjacentLeft ref="1370" drivingDir="opposite"/>
+    <predecessor ref="154"/>
+    <predecessor ref="108"/>
+    <successor ref="151"/>
+    <adjacentLeft ref="105" drivingDir="opposite"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1425">
+  <lanelet id="162">
     <leftBound>
       <point>
-        <x>69.9968</x>
+        <x>70.0</x>
         <y>21.821</y>
       </point>
       <point>
-        <x>70.0773</x>
-        <y>20.0955</y>
+        <x>70.08</x>
+        <y>20.0956</y>
       </point>
       <point>
-        <x>70.1578</x>
-        <y>18.3701</y>
+        <x>70.16</x>
+        <y>18.3702</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>65.849</x>
-        <y>21.791</y>
+        <x>65.85</x>
+        <y>21.7911</y>
       </point>
       <point>
-        <x>65.8941</x>
-        <y>20.0729</y>
+        <x>65.89</x>
+        <y>20.073</y>
       </point>
       <point>
-        <x>65.9392</x>
-        <y>18.3548</y>
+        <x>65.94</x>
+        <y>18.3549</y>
       </point>
     </rightBound>
-    <predecessor ref="1392"/>
-    <successor ref="1407"/>
-    <adjacentLeft ref="1424" drivingDir="same"/>
-    <adjacentRight ref="1415" drivingDir="same"/>
+    <predecessor ref="127"/>
+    <successor ref="143"/>
+    <adjacentLeft ref="161" drivingDir="same"/>
+    <adjacentRight ref="159" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1371">
+  <lanelet id="106">
     <leftBound>
       <point>
-        <x>79.8911</x>
-        <y>18.953</y>
+        <x>79.89</x>
+        <y>18.9531</y>
       </point>
       <point>
-        <x>79.7642</x>
+        <x>79.76</x>
         <y>19.7008</y>
       </point>
       <point>
-        <x>79.463</x>
+        <x>79.46</x>
         <y>21.7668</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>87.924</x>
-        <y>19.8083</y>
+        <x>87.92</x>
+        <y>19.8084</y>
       </point>
       <point>
-        <x>87.6875</x>
+        <x>87.69</x>
         <y>21.2427</y>
       </point>
       <point>
-        <x>87.451</x>
-        <y>22.677</y>
+        <x>87.45</x>
+        <y>22.6771</y>
       </point>
     </rightBound>
-    <predecessor ref="1369"/>
-    <predecessor ref="1396"/>
-    <successor ref="1420"/>
-    <adjacentLeft ref="1398" drivingDir="same"/>
+    <predecessor ref="104"/>
+    <predecessor ref="131"/>
+    <successor ref="156"/>
+    <adjacentLeft ref="133" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1398">
+  <lanelet id="133">
     <leftBound>
       <point>
-        <x>76.1662</x>
+        <x>76.17</x>
         <y>18.5701</y>
       </point>
       <point>
-        <x>75.9739</x>
-        <y>19.9683</y>
+        <x>75.97</x>
+        <y>19.9684</y>
       </point>
       <point>
-        <x>75.7815</x>
+        <x>75.78</x>
         <y>21.3666</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>79.8911</x>
-        <y>18.953</y>
+        <x>79.89</x>
+        <y>18.9531</y>
       </point>
       <point>
-        <x>79.7642</x>
+        <x>79.76</x>
         <y>19.7008</y>
       </point>
       <point>
-        <x>79.463</x>
+        <x>79.46</x>
         <y>21.7668</y>
       </point>
     </rightBound>
-    <predecessor ref="1404"/>
-    <predecessor ref="1372"/>
-    <successor ref="1428"/>
-    <adjacentRight ref="1371" drivingDir="same"/>
+    <predecessor ref="107"/>
+    <predecessor ref="139"/>
+    <successor ref="165"/>
+    <adjacentRight ref="106" drivingDir="same"/>
+    <laneletType>intersection</laneletType>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <lanelet id="1387">
+  <lanelet id="122">
     <leftBound>
       <point>
-        <x>60.6084</x>
-        <y>45.5403</y>
+        <x>60.61</x>
+        <y>45.5404</y>
       </point>
       <point>
-        <x>60.5839</x>
+        <x>60.58</x>
         <y>45.5426</y>
       </point>
       <point>
-        <x>59.9696</x>
+        <x>59.97</x>
         <y>45.9344</y>
       </point>
       <point>
-        <x>54.5148</x>
-        <y>47.1519</y>
+        <x>54.51</x>
+        <y>47.152</y>
       </point>
       <point>
-        <x>50.4004</x>
-        <y>47.8809</y>
+        <x>50.4</x>
+        <y>47.881</y>
       </point>
       <point>
-        <x>46.1103</x>
-        <y>48.3597</y>
+        <x>46.11</x>
+        <y>48.3598</y>
       </point>
       <point>
-        <x>42.6221</x>
-        <y>48.5623</y>
+        <x>42.62</x>
+        <y>48.5624</y>
       </point>
       <point>
-        <x>39.0112</x>
+        <x>39.01</x>
         <y>48.7201</y>
       </point>
       <point>
-        <x>35.9995</x>
+        <x>36.0</x>
         <y>48.681</y>
       </point>
       <point>
-        <x>28.5045</x>
-        <y>48.8819</y>
+        <x>28.5</x>
+        <y>48.882</y>
       </point>
       <point>
-        <x>21.3205</x>
-        <y>48.926</y>
+        <x>21.32</x>
+        <y>48.9261</y>
       </point>
     </leftBound>
     <rightBound>
       <point>
-        <x>60.5809</x>
+        <x>60.58</x>
         <y>53.0439</y>
       </point>
       <point>
-        <x>56.7246</x>
-        <y>52.6531</y>
+        <x>58.2</x>
+        <y>52.8265</y>
       </point>
       <point>
-        <x>52.8732</x>
-        <y>52.2183</y>
+        <x>56.15</x>
+        <y>52.5951</y>
       </point>
       <point>
-        <x>49.0105</x>
-        <y>51.9745</y>
+        <x>50.86</x>
+        <y>51.9867</y>
       </point>
       <point>
-        <x>45.1346</x>
-        <y>51.9489</y>
+        <x>47.25</x>
+        <y>51.9544</y>
       </point>
       <point>
-        <x>41.2592</x>
-        <y>51.8893</y>
+        <x>43.38</x>
+        <y>51.9374</y>
       </point>
       <point>
-        <x>37.3838</x>
-        <y>51.8530</y>
+        <x>39.14</x>
+        <y>51.8412</y>
       </point>
       <point>
-        <x>33.5079</x>
-        <y>51.8793</y>
+        <x>33.82</x>
+        <y>51.9035</y>
       </point>
       <point>
-        <x>29.6320</x>
-        <y>51.9057</y>
+        <x>28.02</x>
+        <y>51.9168</y>
       </point>
       <point>
-        <x>25.7674</x>
-        <y>52.1428</y>
+        <x>22.15</x>
+        <y>52.5061</y>
       </point>
       <point>
         <x>21.91</x>
-        <y>52.5184</y>
+        <y>52.5185</y>
       </point>
     </rightBound>
-    <predecessor ref="1385"/>
+    <predecessor ref="120"/>
     <laneletType>urban</laneletType>
+    <userOneWay>car</userOneWay>
     <userOneWay>motorcycle</userOneWay>
     <userOneWay>bicycle</userOneWay>
-    <userOneWay>car</userOneWay>
     <userBidirectional>priorityVehicle</userBidirectional>
-    <trafficSignRef ref="1362"/>
+    <trafficSignRef ref="1"/>
   </lanelet>
-  <trafficSign id="1362">
+  <trafficSign id="1">
     <trafficSignElement>
-      <trafficSignID></trafficSignID>
+      <trafficSignID>274</trafficSignID>
       <additionalValue>40mph</additionalValue>
     </trafficSignElement>
     <position>
       <point>
-        <x>92.8863</x>
-        <y>12.0752</y>
+        <x>92.89</x>
+        <y>12.0753</y>
       </point>
     </position>
     <virtual>false</virtual>
   </trafficSign>
+  <intersection id="170">
+    <incoming id="166">
+      <incomingLanelet ref="128"/>
+      <incomingLanelet ref="150"/>
+      <incomingLanelet ref="123"/>
+      <incomingLanelet ref="125"/>
+      <incomingLanelet ref="126"/>
+      <incomingLanelet ref="127"/>
+      <successorsRight ref="149"/>
+      <successorsStraight ref="159"/>
+      <successorsStraight ref="162"/>
+      <successorsStraight ref="102"/>
+      <successorsStraight ref="140"/>
+      <successorsStraight ref="142"/>
+      <successorsStraight ref="143"/>
+      <successorsLeft ref="160"/>
+      <successorsLeft ref="161"/>
+      <isLeftOf ref="169"/>
+    </incoming>
+    <incoming id="167">
+      <incomingLanelet ref="152"/>
+      <incomingLanelet ref="153"/>
+      <successorsRight ref="112"/>
+      <successorsRight ref="102"/>
+      <successorsRight ref="111"/>
+      <successorsStraight ref="112"/>
+      <successorsStraight ref="105"/>
+      <successorsStraight ref="155"/>
+      <successorsStraight ref="157"/>
+      <successorsLeft ref="104"/>
+      <successorsLeft ref="105"/>
+      <successorsLeft ref="107"/>
+      <isLeftOf ref="166"/>
+    </incoming>
+    <incoming id="168">
+      <incomingLanelet ref="129"/>
+      <incomingLanelet ref="130"/>
+      <incomingLanelet ref="109"/>
+      <incomingLanelet ref="138"/>
+      <successorsRight ref="132"/>
+      <successorsStraight ref="106"/>
+      <successorsStraight ref="131"/>
+      <successorsStraight ref="139"/>
+      <successorsStraight ref="133"/>
+      <successorsLeft ref="108"/>
+      <successorsLeft ref="110"/>
+      <isLeftOf ref="167"/>
+    </incoming>
+    <incoming id="169">
+      <incomingLanelet ref="101"/>
+      <successorsRight ref="113"/>
+      <successorsStraight ref="154"/>
+      <successorsStraight ref="110"/>
+      <successorsLeft ref="103"/>
+      <isLeftOf ref="168"/>
+    </incoming>
+  </intersection>
 </commonRoad>
