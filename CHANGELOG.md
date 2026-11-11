@@ -2,7 +2,7 @@
 
 ## [1.0.0]
 
-## [2026.1] - 2026-10-13
+## [2026.1.0] - 2026-10-13
 
 - changed default to obstacles-start-at-zero=True
 - added `--enforced-planning-problem-selection` (default True): the planning problem is chosen from obstacles present at the first time step and for at least 75% (fallback 50%) of the scenario, otherwise the scenario is skipped; ignored for more than one planning problem
@@ -16,6 +16,8 @@
 - bugfix `--all-vehicles --samples-per-recording` crashed for more than one sample
 - rounD maps: fixed map names of Kackertstrasse and Thiergarten (both were `ZAM_MUC-1`), and fix lanelet maps
 - added `--seed` (default 42): seeds the random ego selection and the window sampling of `--samples-per-recording`, so conversions are reproducible; -1 disables seeding. Recordings are now read in sorted file order, so the result does not depend on the filesystem's listing order
+- highD: Improved vehicle heading continuity and fixed bug in low-speed stability.
+- inD: Improved intersection definitions, lanelet connections, left_of relationships, stop lines, and priority signs; added intersection-generation script.
 
 ### Added
 

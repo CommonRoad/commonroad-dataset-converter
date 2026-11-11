@@ -26,6 +26,11 @@ See [docs/datasets.md](docs/datasets.md) for an overview of the datasets.
 The documentation can be found [here](https://commonroad-dataset-converters-cps-commonroad-259f4c7766707dbbd5.pages.gitlab.lrz.de/).
 
 ## Install
+[![Ubuntu 22.04](https://img.shields.io/badge/Ubuntu-22.04-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+
+
+We support Linux and recommend Ubuntu 22.04.
 
 ```bash
 pip install commonroad-dataset-converter
@@ -178,4 +183,17 @@ Example: Convert the highD dataset
 ```bash
 docker run -v `pwd`/highd_dataset:/data:ro -v `pwd`/highd_scenarios:/output commonroad-dataset-converter \
     --max-scenarios 20 --samples-per-recording 20 /data /output highd
+```
+
+
+## Citation
+
+If you use our converter, please cite:
+
+```bibtex
+@misc{cps2026crconverter,
+  author       = {{TUM Professorship of Cyber-Physical Systems (CPS)} and Maierhofer, Sebastian and Gressenbuch, Luis and Lin, Yuanfei and Wang, Xiao and Mascetta, Tobias and Wang, Youran and Kasselmann, Ansgar},
+  title        = {{CommonRoad} Dataset Converter},
+  year         = {2026}
+}
 ```

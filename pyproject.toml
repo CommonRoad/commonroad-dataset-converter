@@ -36,6 +36,7 @@ pydantic = "^2.3.0"
 [tool.poetry.scripts]
 crconvert = 'crdata.main:cli'
 
+# dev
 [tool.poetry.group.dev]
 optional = true
 
@@ -45,6 +46,15 @@ pytest = "^8.3.2"
 mypy = "^2.4.0"
 commonroad-scenario-designer = { git = "https://github.com/CommonRoad/commonroad-scenario-designer", branch = "develop" }
 
+
+# test
+[tool.poetry.group.test]
+optional = true
+
+[tool.poetry.group.test.dependencies]
+coverage = "^6.5.0"
+
+# docs
 [tool.poetry.group.docs]
 optional = true
 

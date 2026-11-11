@@ -1,5 +1,4 @@
 # Welcome to the CommonRoad Dataset Converter
-
 This tool allows users to convert a number of [datasets](./datasets.md) to the CommonRoad format with a variety of options.
 We support all levelX datasets (e.g., highD, exiD, rounD) as well as our own Munich dataset MONA and many more.
 
@@ -14,4 +13,17 @@ Per agreement with the dataset providers, we provide this tool, and you can down
 the raw dataset from their respective websites, e.g., [levelX](https://levelxdata.com/).
 You can directly run this tool on the downloaded raw dataset to get the CommonRoad scenarios.
 
+## Citation
+
+If you use our converter, please cite:
+
+```bibtex
+@misc{cps2026crconverter,
+  author       = {{TUM Professorship of Cyber-Physical Systems (CPS)} and Maierhofer, Sebastian and Gressenbuch, Luis and Lin, Yuanfei and Wang, Xiao and Mascetta, Tobias and Wang, Youran and Kasselmann, Ansgar},
+  title        = {{CommonRoad} Dataset Converter},
+  year         = {2026}
+}
+```
+
+## Getting Started
 **Next**, go to [Getting Started](./getting_started.md).
