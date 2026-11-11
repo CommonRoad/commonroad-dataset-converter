@@ -82,6 +82,11 @@ test_build_pages:
 build_pages:
   stage: build
   before_script:
+  when: manual
+  only:
+    - develop
+    - master
+    - release
   script:
     - mkdocs build
   artifacts:
