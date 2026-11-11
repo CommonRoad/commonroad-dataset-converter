@@ -1,6 +1,6 @@
 # Dataset Converters
 
-This repository contains converters from different datasets to CommonRoad scenarios using a common commandline interface.
+<img src="docs/assets/cr-converter-logo.svg" alt="cr-converter-logo" width="50"> This repository contains converters from different datasets to CommonRoad scenarios using a common commandline interface.
 We recommend using it to generate large amounts of real-world datasets for machine learning in motion planning and prediction, as well
 as for large-scale evaluations.
 

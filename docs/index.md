@@ -2,6 +2,8 @@
 This tool allows users to convert a number of [datasets](./datasets.md) to the CommonRoad format with a variety of options.
 We support all levelX datasets (e.g., highD, exiD, rounD) as well as our own Munich dataset MONA and many more.
 
+<img src="./assets/cr-converter-logo.svg" alt="CommonRoad Dataset Converter" width="150">
+
 **Prominent use cases include**:
 
 - real-world datasets for learning-based motion planning and prediction, e.g., using diffusion or reinforcement learning.
