@@ -1,5 +1,4 @@
 # Welcome to the CommonRoad Dataset Converter
-
 This tool allows users to convert a number of [datasets](./datasets.md) to the CommonRoad format with a variety of options.
 We support all levelX datasets (e.g., highD, exiD, rounD) as well as our own Munich dataset MONA and many more.
 

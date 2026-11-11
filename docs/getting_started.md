@@ -12,7 +12,15 @@ This page gives an overview of commonly used functionalities.
 
 ## Steps
 
-1. Install this tool; we recommend Anaconda as an environment
+1. Install this tool; we support Linux and recommend Ubuntu 22.04. and Anaconda
+[![Ubuntu 22.04](https://img.shields.io/badge/Ubuntu-22.04-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+
+
+```bash
+pip install commonroad-dataset-converter
+```
+
 2. Download a supported [dataset](./datasets.md) you want to use
 3. You can either use some frequently used commands from this page or review the [full command list](./cli.md) to customize the output
 
