@@ -46,7 +46,7 @@ Use cases include the CommonRoad-Diffusion-Planning toolbox and our and other pe
 
 ## One Scenario per Car
 
-To create one scenario per car, spanning the car's entire lifetime, run:
+To create one scenario per car in a recording, spanning the respective car's entire lifetime, run:
 
 ```bash
 crconvert --all-vehicles INPUT_DIR OUTPUT_DIR COMMAND
@@ -55,3 +55,6 @@ crconvert --all-vehicles INPUT_DIR OUTPUT_DIR COMMAND
 For a more detailed example, see [Converting Scenarios for Learning](./examples.md#converting-scenarios-for-learning).
 
 **Next**, see the [full CLI command list](./cli.md), the [supported datasets](./datasets.md), or [how scenarios are selected](./time_spans.md).
+
+## Faster Dataset Generation
+You can run mutliple converter processes using `--num-processes`.

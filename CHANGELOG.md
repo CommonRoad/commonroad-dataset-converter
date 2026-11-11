@@ -16,7 +16,7 @@
 - bugfix `--all-vehicles --samples-per-recording` crashed for more than one sample
 - rounD maps: fixed map names of Kackertstrasse and Thiergarten (both were `ZAM_MUC-1`), and fix lanelet maps
 - added `--seed` (default 42): seeds the random ego selection and the window sampling of `--samples-per-recording`, so conversions are reproducible; -1 disables seeding. Recordings are now read in sorted file order, so the result does not depend on the filesystem's listing order
-- highD: Improved vehicle heading continuity and fixed bug in low-speed stability. 
+- highD: Improved vehicle heading continuity and fixed bug in low-speed stability.
 - inD: Improved intersection definitions, lanelet connections, left_of relationships, stop lines, and priority signs; added intersection-generation script.
 
 ### Added
