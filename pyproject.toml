@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "commonroad-dataset-converter"
-version = "2026.1.0"
+version = "2026.1.1"
 description = "CommonRoad Dataset Converter"
 authors = ["Cyber-Physical Systems Group, Technical University of Munich <commonroad@lists.lrz.de>"]
 license = "BSD-3-Clause"
@@ -27,7 +27,7 @@ typer = ">=0.9,<0.13"
 click = "<=8.1"
 tqdm = "^4.64.1"
 pyproj = "^3.4.0"
-pyarrow = ">=10.0.1"
+pyarrow = ">=10.0.1,<26"
 commonroad-route-planner = "^2025.1.0"
 commonroad-drivability-checker = "^2025.4"
 commonroad-clcs = "^2025.2.0"
